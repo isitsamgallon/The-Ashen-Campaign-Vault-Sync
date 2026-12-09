@@ -10,7 +10,6 @@ attendance:
   - "[[Rowan Hales]]"
   - "[[Tom Brothers]]"
   - "[[Caleb Hamlet]]"
-  - "[[Jae Knight]]"
 ---
 # Session Information
 **Session Date:** 8th Dec 2026 
@@ -22,14 +21,6 @@ attendance:
 
 # Full Session Notes
 Session is being written by [[Rowan Hales]]
-
-
-
-
-
-
-
-
 
 # Trivia & Notes
 - 

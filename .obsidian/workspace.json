@@ -34,40 +34,6 @@
             }
           },
           {
-            "id": "a1eefea3ff36b671",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Named Characters & Beasts/Important Characters/Kaelis Ignithar.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "Kaelis Ignithar"
-            }
-          },
-          {
-            "id": "9cecf30a4a681d23",
-            "type": "leaf",
-            "state": {
-              "type": "digital-garden-publication-center",
-              "state": {},
-              "icon": "book-up",
-              "title": "Publication Center"
-            }
-          },
-          {
             "id": "963bdc060c586d61",
             "type": "leaf",
             "state": {
@@ -116,7 +82,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -175,7 +141,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 374.5
+    "width": 280.5
   },
   "right": {
     "id": "8a89b070f138d311",
@@ -240,7 +206,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Homepage.md",
+                "file": "Session Notes/09 Dangerous Deities/Session 72.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": false
               },
@@ -253,11 +219,10 @@
       }
     ],
     "direction": "horizontal",
-    "width": 472.5
+    "width": 320.5
   },
   "left-ribbon": {
     "hiddenItems": {
-      "obsidian-git:Open Git source control": false,
       "bases:Create new base": false,
       "audio-recorder:Start/stop recording": false,
       "graph:Open graph view": false,
@@ -267,10 +232,11 @@
       "switcher:Open quick switcher": false,
       "homepage:Open homepage": false,
       "templater-obsidian:Templater": false,
-      "digitalgarden:Digital Garden Publication Center": false
+      "digitalgarden:Digital Garden Publication Center": false,
+      "obsidian-git:Open Git source control": false
     }
   },
-  "active": "9cecf30a4a681d23",
+  "active": "a2d56b85f3918653",
   "lastOpenFiles": [
     "Homepage.md",
     "Named Characters & Beasts/Important Characters/Issac Bennett.md",
