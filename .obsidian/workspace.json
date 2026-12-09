@@ -58,16 +58,6 @@
             }
           },
           {
-            "id": "340b9454077ff6a2",
-            "type": "leaf",
-            "state": {
-              "type": "digital-garden-publication-center",
-              "state": {},
-              "icon": "book-up",
-              "title": "Publication Center"
-            }
-          },
-          {
             "id": "7252ecc140f045bb",
             "type": "leaf",
             "state": {
@@ -89,6 +79,30 @@
               },
               "icon": "lucide-file",
               "title": "Issac Bennett"
+            }
+          },
+          {
+            "id": "5f2a8f5c4e1029f2",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Session Notes/09 Dangerous Deities/Session 72.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Session 72"
             }
           }
         ],
@@ -216,7 +230,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Named Characters & Beasts/Important Characters/Issac Bennett.md",
+                "file": "Session Notes/09 Dangerous Deities/Session 72.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": false
               },
@@ -246,13 +260,13 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "7252ecc140f045bb",
+  "active": "5f2a8f5c4e1029f2",
   "lastOpenFiles": [
+    "Homepage.md",
+    "Named Characters & Beasts/Important Characters/Issac Bennett.md",
     "Session Notes/09 Dangerous Deities/Session 6.md",
     "Session Notes/09 Dangerous Deities/Session 71.md",
     "Session Notes/09 Dangerous Deities/Session 72.md",
-    "Homepage.md",
-    "Named Characters & Beasts/Important Characters/Issac Bennett.md",
     "Named Characters & Beasts/Important Characters/Kaelis Ignithar.md",
     "Named Characters & Beasts/Important Characters/Haldir Heleyarus.md",
     "Admin/Attachments/Haldir Heleyarus portrait.png.~tmp",
