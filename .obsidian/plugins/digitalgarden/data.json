@@ -128,5 +128,6 @@
     "dgEnableSearch": "true",
     "dgLinkPreview": "false"
   },
-  "gardenCommunityPluginsEnabled": true
+  "gardenCommunityPluginsEnabled": true,
+  "siteSettingsMovedNoticeDismissed": true
 }
