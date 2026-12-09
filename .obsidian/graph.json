@@ -1,0 +1,100 @@
+{
+  "collapse-filter": false,
+  "search": "",
+  "showTags": true,
+  "showAttachments": true,
+  "hideUnresolved": true,
+  "showOrphans": true,
+  "collapse-color-groups": false,
+  "colorGroups": [
+    {
+      "query": "path:\"The Party\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 6056662
+      }
+    },
+    {
+      "query": "path:Groups  ",
+      "color": {
+        "a": 1,
+        "rgb": 11392604
+      }
+    },
+    {
+      "query": "path:\"Important Characters\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 1599512
+      }
+    },
+    {
+      "query": "path:\"Named Characters\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 6084269
+      }
+    },
+    {
+      "query": "path:Locations  ",
+      "color": {
+        "a": 1,
+        "rgb": 6073814
+      }
+    },
+    {
+      "query": "path:Gods  ",
+      "color": {
+        "a": 1,
+        "rgb": 13524432
+      }
+    },
+    {
+      "query": "path:\"Books, Documents & Artefacts\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 13407283
+      }
+    },
+    {
+      "query": "path:\"Forge of the Astral Blades\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 16514816
+      }
+    },
+    {
+      "query": "tag:#TheAshenPantheon  ",
+      "color": {
+        "a": 1,
+        "rgb": 16753152
+      }
+    },
+    {
+      "query": "path:MISC  ",
+      "color": {
+        "a": 1,
+        "rgb": 16358764
+      }
+    },
+    {
+      "query": "path:\"Session Notes\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 13435908
+      }
+    }
+  ],
+  "collapse-display": false,
+  "showArrow": true,
+  "textFadeMultiplier": -2.1,
+  "nodeSizeMultiplier": 1.36328125,
+  "lineSizeMultiplier": 1.82265625,
+  "collapse-forces": false,
+  "centerStrength": 0.4296875,
+  "repelStrength": 13.28125,
+  "linkStrength": 0.858108108108108,
+  "linkDistance": 266,
+  "scale": 0.2726859917360059,
+  "close": false
+}

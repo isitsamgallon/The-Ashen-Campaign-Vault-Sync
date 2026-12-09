@@ -1,0 +1,13 @@
+{
+  "alwaysUpdateLinks": true,
+  "promptDelete": false,
+  "propertiesInDocument": "visible",
+  "attachmentFolderPath": "Admin/Attachments",
+  "readableLineLength": true,
+  "rightToLeft": false,
+  "userIgnoreFilters": [
+    "Admin/Scripts/",
+    "Admin/Templates/"
+  ],
+  "showUnsupportedFiles": true
+}

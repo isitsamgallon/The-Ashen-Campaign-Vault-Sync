@@ -1,0 +1,21 @@
+views:
+  - type: table
+    name: Table
+    filters:
+      and:
+        - role == "Party Member"
+  - type: cards
+    name: The Party
+    filters:
+      and:
+        - role == "Party Member"
+        - '!file.name.endsWith("†")'
+    order:
+      - file.name
+      - class
+      - Nation
+      - race
+    imageFit: contain
+    image: note.Cover
+  - type: cards
+    name: View 2

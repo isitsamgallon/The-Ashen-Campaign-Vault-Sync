@@ -1,0 +1,20 @@
+---
+tags:
+  - Undiscovered
+Nation: The Desert
+dg-publish: true
+city type: Building
+icon: place
+discovery: Undiscovered
+---
+### Overview
+A bridge in [[The Desert]].
+
+### History & Mentions
+```dataview
+TABLE WITHOUT ID
+	file.link AS "§", 
+	x AS "Interactions" FROM "Session Notes"
+FLATTEN x WHERE contains(x,this.file.name) 
+SORT file.name DESC
+```

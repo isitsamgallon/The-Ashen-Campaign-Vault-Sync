@@ -1,0 +1,32 @@
+---
+dg-publish: true
+---
+- [ ] Kill with [[The Ethertwist Haunter]] 
+- [ ] Deal with the Dwarves of [[Fort Moldan]]
+- [ ] Create a trade deal between the [[Organisation of Free Cities (OFC)]] and [[Ehobel]].
+- [x] Deal with the [[Angel Under The Well]]  [completion:: 2025-07-31]
+- [ ] Go to [[Lost Haven]] and finish [[Kal The Korrigan †]]'s business.
+- [x] Travel to [[Itone Isles]] ✅ 2024-12-24
+	- [x] Learn more about [[Uti †]]. ✅ 2024-12-24
+	- [x] Find [[Enel Cubus †]] ✅ 2024-12-24
+	- [x] Learn about [[Sword of Whispers]] ✅ 2024-12-24
+- [ ] Enact the rest of the [[OFC Plans]].
+- [ ] Explore [[The Desert]]
+	- [ ] Learn about the towns mentioned in the [[Old Pyramid Map]].
+		- [ ] Travel to [[Falkwayn]]
+		- [ ] Travel to [[Peyabo]]
+		- [ ] Travel to [[Sumene]]
+- [ ] [[The Auditors]]
+	- [ ] Learn what [[Xekai]] 's plan/ role is
+	- [ ] Learn what their current goals are
+	- [ ] Go to [[The Auditors]] Hideout
+- [ ] Return [[Obeus Yelris]] to [[Ehobel]]
+- [ ] Learn what happened to [[Dawnhaven]].
+- [x] Learn about [[Eldros]]  [completion:: 2025-07-31]
+- [x] Learn about [[Somnora]]  [completion:: 2025-07-31]
+- [ ] Learn more about [[Ebis Daro]]
+- [ ] Learn who the [[Illusion Master]] is
+- [x] Find the [[Firesoul Greatsword]] ✅ 2024-12-24
+- [x] Cure [[Mordecai Reverence]] for being processed by [[Seifer Willow ‡]]  [completion:: 2025-05-26]
+	- [x] Go to [[The All-Father Temple]] and ask [[Malin]]  [completion:: 2025-05-26]
+- [ ] Figure out what 's happening to [[Halfbie]]

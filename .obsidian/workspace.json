@@ -1,0 +1,324 @@
+{
+  "main": {
+    "id": "5324373015726ba8",
+    "type": "split",
+    "children": [
+      {
+        "id": "05eb9fdc59a0ab6f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0be0f0d25b93cd20",
+            "type": "leaf",
+            "pinned": true,
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Homepage.md",
+                "mode": "preview",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": true,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "pinned": true,
+              "icon": "lucide-file",
+              "title": "Homepage"
+            }
+          },
+          {
+            "id": "a1eefea3ff36b671",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Named Characters & Beasts/Important Characters/Kaelis Ignithar.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Kaelis Ignithar"
+            }
+          },
+          {
+            "id": "9cecf30a4a681d23",
+            "type": "leaf",
+            "state": {
+              "type": "digital-garden-publication-center",
+              "state": {},
+              "icon": "book-up",
+              "title": "Publication Center"
+            }
+          },
+          {
+            "id": "963bdc060c586d61",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Session Notes/09 Dangerous Deities/Session 72.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Session 72"
+            }
+          },
+          {
+            "id": "7252ecc140f045bb",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Named Characters & Beasts/Important Characters/Issac Bennett.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Issac Bennett"
+            }
+          }
+        ],
+        "currentTab": 2
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "df4417287a3689f4",
+    "type": "split",
+    "children": [
+      {
+        "id": "cc5ee500e3c10920",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "33d07f9a41dfed6f",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "a194b655ae32233d",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "file:som",
+                "matchingCase": false,
+                "explainSearch": true,
+                "collapseAll": true,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "becca5003556965d",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 374.5
+  },
+  "right": {
+    "id": "8a89b070f138d311",
+    "type": "split",
+    "children": [
+      {
+        "id": "f407689f75d8bcbc",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e5f73c027d48519c",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Session Notes/03 The Worst Diplomates/Session 25.md",
+                "collapseAll": true,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": false
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Session 25"
+            }
+          },
+          {
+            "id": "f7618d6c66edcf7a",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "b97f0c7e696acd1e",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Session Notes/03 The Worst Diplomates/Session 25.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Session 25"
+            }
+          },
+          {
+            "id": "a2d56b85f3918653",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Homepage.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": false
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          }
+        ],
+        "currentTab": 3
+      }
+    ],
+    "direction": "horizontal",
+    "width": 472.5
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "obsidian-git:Open Git source control": false,
+      "bases:Create new base": false,
+      "audio-recorder:Start/stop recording": false,
+      "graph:Open graph view": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "random-note:Open random note": false,
+      "switcher:Open quick switcher": false,
+      "homepage:Open homepage": false,
+      "templater-obsidian:Templater": false,
+      "digitalgarden:Digital Garden Publication Center": false
+    }
+  },
+  "active": "9cecf30a4a681d23",
+  "lastOpenFiles": [
+    "Homepage.md",
+    "Named Characters & Beasts/Important Characters/Issac Bennett.md",
+    "Session Notes/09 Dangerous Deities/Session 72.md",
+    "Named Characters & Beasts/Important Characters/Kaelis Ignithar.md",
+    "Named Characters & Beasts/Important Characters/Haldir Heleyarus.md",
+    "Admin/Attachments/Haldir Heleyarus portrait.png.~tmp",
+    "Admin/Attachments/Haldir Heleyarus portrait.png",
+    "Named Characters & Beasts/Important Characters/Ebis Daro.md",
+    "Named Characters & Beasts/Important Characters/Galen Verix ‡.md",
+    "Admin/Attachments/Galen Verix Portrait.png.~tmp",
+    "Admin/Attachments/Galen Verix Portrait.png",
+    "Named Characters & Beasts/Important Characters/Obeus Yelris.md",
+    "Admin/Attachments/Ebis Daro Portrait.png.~tmp",
+    "Admin/Attachments/Ebis Daro Portrait.png",
+    "Locations/Ehobel/Ehobel.md",
+    "Locations/OFC/OFC.md",
+    "Locations/The Desert/The Desert.md",
+    "Locations/The Deadlands/The Deadlands.md",
+    "Locations/The Dawn Empire/The Dawn Empire.md",
+    "Gallery.md",
+    "Admin/Gallery Images.md",
+    "Locations/The Dawn Empire/Baytown.md",
+    "Locations/Luminarch Concord/Luminarch Concord.md",
+    "Locations/The Dawn Empire/Newhall.md",
+    "Locations/Locations.md",
+    "The Party.base",
+    "The Party/Other Party Members/Meta/Sam Gallon.md",
+    "Named Characters & Beasts/Freya Knight.md",
+    "The Party/Aiden Knight.md",
+    "Gods & Heralds/Somnora/Somnora.md",
+    "Gods & Heralds/Gods & Heralds.md",
+    "Admin/Templates/New Nation.md",
+    "Locations/The Forest of Rhen/The Forest of Rhen.md",
+    "Admin/Attachments/@Tulan_New.jpg.~tmp",
+    "Admin/Attachments/@Tulan_New.jpg",
+    "Admin/Attachments/@Uvam_New.jpg.~tmp",
+    "Admin/Attachments/@Uvam_New.jpg",
+    "Admin/Attachments/@EmberPeak_New.jpg",
+    "Admin/Attachments/@LostHaven_New.jpg.~tmp",
+    "Admin/Attachments/@LostHaven_New.jpg",
+    "Admin/Attachments/@TheEmraldFort_New.jpg.~tmp",
+    "Admin/Attachments/@TheEmraldFort_New.jpg",
+    "Admin/Attachments/@ItoneIsle_New.jpg.~tmp",
+    "Admin/Attachments/@ItoneIsle_New.jpg",
+    "Admin/Attachments/@TheGoldenFort_New.jpg.~tmp",
+    "Admin/Attachments/@TheGoldenFort_New.jpg",
+    "Untitled.canvas",
+    "Untitled 1.canvas"
+  ]
+}

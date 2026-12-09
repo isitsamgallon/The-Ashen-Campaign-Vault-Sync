@@ -1,0 +1,69 @@
+{
+  "data_version": 2,
+  "command_timeout": 5,
+  "templates_folder": "Admin/Templates",
+  "templates_pairs": [],
+  "trigger_on_file_creation_mode": "folder",
+  "auto_jump_to_cursor": false,
+  "jump_to_cursor_after_file_name": false,
+  "shell_path": "",
+  "user_scripts_folder": "Admin/Scripts",
+  "folder_templates": [
+    {
+      "folder": "Session Notes",
+      "template": "Admin/Templates/New Session.md"
+    },
+    {
+      "folder": "The Party",
+      "template": "Admin/Templates/New Party Member.md"
+    },
+    {
+      "folder": "Named Characters & Beasts",
+      "template": "Admin/Templates/New NPC.md"
+    },
+    {
+      "folder": "Locations",
+      "template": "Admin/Templates/New Location.md"
+    },
+    {
+      "folder": "/",
+      "template": "Admin/Templates/Basic Template.md"
+    },
+    {
+      "folder": "Books, Documents & Artefacts",
+      "template": "Admin/Templates/New Book or Document.md"
+    },
+    {
+      "folder": "Admin",
+      "template": "Admin/Templates/NO TEMPLATE.md"
+    },
+    {
+      "folder": "Other Information/Races",
+      "template": "Admin/Templates/RacesTemplate.md"
+    },
+    {
+      "folder": "Groups & Factions",
+      "template": "Admin/Templates/NewGroup.md"
+    },
+    {
+      "folder": "Other Information/Unique Items",
+      "template": "Admin/Templates/Unique Item Template.md"
+    },
+    {
+      "folder": "History & Events",
+      "template": "Admin/Templates/Eras.md"
+    }
+  ],
+  "file_templates": [
+    {
+      "regex": ".*",
+      "template": "Admin/Templates/New Note (Basic).md"
+    }
+  ],
+  "syntax_highlighting": true,
+  "syntax_highlighting_mobile": false,
+  "enabled_templates_hotkeys": [],
+  "startup_templates": [],
+  "intellisense_render": "1",
+  "ignore_folders_on_creation": []
+}

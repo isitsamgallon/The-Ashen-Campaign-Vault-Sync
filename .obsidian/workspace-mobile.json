@@ -1,0 +1,359 @@
+{
+  "main": {
+    "id": "03c3e1f7e5453e17",
+    "type": "split",
+    "children": [
+      {
+        "id": "d8d95bb1ebed452e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f70ab8cfaa962481",
+            "type": "leaf",
+            "state": {
+              "type": "localgraph",
+              "state": {
+                "file": "Named Characters & Beasts/Genevieve †.md",
+                "options": {
+                  "collapse-filter": true,
+                  "search": "",
+                  "localJumps": 1,
+                  "localBacklinks": true,
+                  "localForelinks": true,
+                  "localInterlinks": false,
+                  "showTags": false,
+                  "showAttachments": false,
+                  "hideUnresolved": false,
+                  "collapse-color-groups": true,
+                  "colorGroups": [],
+                  "collapse-display": true,
+                  "showArrow": false,
+                  "textFadeMultiplier": 0,
+                  "nodeSizeMultiplier": 1,
+                  "lineSizeMultiplier": 1,
+                  "collapse-forces": true,
+                  "centerStrength": 0.518713248970312,
+                  "repelStrength": 10,
+                  "linkStrength": 1,
+                  "linkDistance": 250,
+                  "scale": 2.3298334159652136,
+                  "close": false
+                }
+              },
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          },
+          {
+            "id": "598991b82293f2cb",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          },
+          {
+            "id": "7e776114a061766d",
+            "type": "leaf",
+            "pinned": true,
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Admin/Admin Dashboard.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "pinned": true,
+              "icon": "lucide-file",
+              "title": "Admin Dashboard"
+            }
+          },
+          {
+            "id": "a3481ea873dcda98",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
+          },
+          {
+            "id": "cb09544ea6941a31",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
+          },
+          {
+            "id": "a3bd49f698e21991",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Session Notes/Season 3 - The Worst Diplomates/Session 16.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": false
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Session 16"
+            }
+          },
+          {
+            "id": "0f53b37ffe5e9e8f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Named Characters & Beasts/Important Characters/The Auditors/Xekai.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": false
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Xekai"
+            }
+          },
+          {
+            "id": "7c2644c006b1a8e9",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Named Characters & Beasts/Beasts & Animals/Mannnnnn †.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Mannnnnn †"
+            }
+          }
+        ],
+        "currentTab": 7
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "dafc26f606d11a07",
+    "type": "mobile-drawer",
+    "children": [
+      {
+        "id": "51f2af8740674ce6",
+        "type": "leaf",
+        "state": {
+          "type": "file-explorer",
+          "state": {
+            "sortOrder": "alphabetical",
+            "autoReveal": false
+          },
+          "icon": "lucide-folder-closed",
+          "title": "Files"
+        }
+      },
+      {
+        "id": "725921fbb18b8c00",
+        "type": "leaf",
+        "state": {
+          "type": "search",
+          "state": {
+            "query": "",
+            "matchingCase": false,
+            "explainSearch": false,
+            "collapseAll": false,
+            "extraContext": false,
+            "sortOrder": "alphabetical"
+          },
+          "icon": "lucide-search",
+          "title": "Search"
+        }
+      },
+      {
+        "id": "8695ed5ac8654f24",
+        "type": "leaf",
+        "state": {
+          "type": "tag",
+          "state": {
+            "sortOrder": "frequency",
+            "useHierarchy": true
+          },
+          "icon": "lucide-tags",
+          "title": "Tags"
+        }
+      },
+      {
+        "id": "30d1bcec2d67a960",
+        "type": "leaf",
+        "state": {
+          "type": "bookmarks",
+          "state": {},
+          "icon": "lucide-bookmark",
+          "title": "Bookmarks"
+        }
+      },
+      {
+        "id": "1a16f70fd8f7f52f",
+        "type": "leaf",
+        "state": {
+          "type": "file-tree-view",
+          "state": {},
+          "icon": "sheets-in-box",
+          "title": "File Tree"
+        }
+      }
+    ],
+    "currentTab": 4
+  },
+  "right": {
+    "id": "148cdf3e1a8b28bd",
+    "type": "mobile-drawer",
+    "children": [
+      {
+        "id": "98e36be98c7d3bad",
+        "type": "leaf",
+        "state": {
+          "type": "backlink",
+          "state": {
+            "file": "Named Characters & Beasts/Genevieve †.md",
+            "collapseAll": false,
+            "extraContext": false,
+            "sortOrder": "alphabetical",
+            "showSearch": false,
+            "searchQuery": "",
+            "backlinkCollapsed": false,
+            "unlinkedCollapsed": true
+          },
+          "icon": "links-coming-in",
+          "title": "Backlinks"
+        }
+      },
+      {
+        "id": "f0c40dec1243598c",
+        "type": "leaf",
+        "state": {
+          "type": "outgoing-link",
+          "state": {
+            "file": "Named Characters & Beasts/Genevieve †.md",
+            "linksCollapsed": false,
+            "unlinkedCollapsed": true
+          },
+          "icon": "links-going-out",
+          "title": "Outgoing links"
+        }
+      },
+      {
+        "id": "af733236758a4c66",
+        "type": "leaf",
+        "state": {
+          "type": "outline",
+          "state": {
+            "file": "Named Characters & Beasts/Genevieve †.md"
+          },
+          "icon": "lucide-list",
+          "title": "Outline"
+        }
+      }
+    ],
+    "currentTab": 0
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "audio-recorder:Start/stop recording": false,
+      "obsidian-regex-pipeline:Regex Rulesets": false,
+      "table-editor-obsidian:Advanced Tables Toolbar": false,
+      "switcher:Open quick switcher": false,
+      "digitalgarden:Digital Garden Publication Center": false,
+      "file-tree-alternative:File Tree Alternative Plugin": false,
+      "homepage:Open homepage": false,
+      "templater-obsidian:Templater": false,
+      "obsidian-5e-statblocks:Open Creature pane": false,
+      "obsidian-leaflet-plugin:Open Leaflet Map": false,
+      "random-note:Open random note": false,
+      "graph:Open graph view": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "obsidian42-brat:BRAT": false
+    }
+  },
+  "active": "7c2644c006b1a8e9",
+  "lastOpenFiles": [
+    "Named Characters & Beasts/Historically Significant  Characters/Grayfall Empire Characters/Redmund Verix †.md",
+    "Named Characters & Beasts/Important Characters/Seifer Willow ‡.md",
+    "Admin/Admin Dashboard.md",
+    "Named Characters & Beasts/Important Characters/The Auditors/Xekai.md",
+    "Admin/Templates/New Session.md",
+    "Other Information/Lightbearers.md",
+    "Other Information/Races/Inchlings.md",
+    "Other Information/Races/Humans.md",
+    "Other Information/Races/Elves.md",
+    "Other Information/Races/Races.md",
+    "Other Information/Perpetual.md",
+    "Session Notes/Season 2 - The War for The OFC's Freedom/Session 15.md",
+    "Session Notes/Season 3 - The Worst Diplomates/Session 16.md",
+    "Session Notes/Season 4 - Ignatius Beckons/Session 32.md",
+    "Session Notes/Season 2 - The War for The OFC's Freedom/Session 14.md",
+    "Named Characters & Beasts/Important Characters/Velthis.md",
+    "Named Characters & Beasts/Important Characters/The Auditors/Uti †.md",
+    "Books, Documents & Artefacts/Poems from the Sand Dunes.md",
+    "Books, Documents & Artefacts/The Eldritch Curse of Eldermire Forest.md",
+    "Gods & Heralds/Herald.md",
+    "PCs/Dead/Kal †.md",
+    "PCs/The Korrigan/The Korrigan.md",
+    "PCs/Dead/Chenris Tallfellow †.md",
+    "Untitled",
+    "Session Notes/Season 3 - The Worst Diplomates/Session 25.md",
+    "Named Characters & Beasts/Genevieve †.md",
+    "MISC/Display Tags/The Ashen Book.md",
+    "Session Notes/Season 4 - Name Undecided",
+    "MISC/Images/CapitalCityMarker.png",
+    "MISC/Images/MapMarker.png",
+    "MISC/Images/MapFortIcon.png",
+    "MISC/Images/MapWallIcon.png",
+    "MISC/Images/MapTowerIcon.png",
+    "IMG_0309.jpeg"
+  ]
+}

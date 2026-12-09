@@ -1,0 +1,345 @@
+{
+  "main": {
+    "id": "5324373015726ba8",
+    "type": "split",
+    "children": [
+      {
+        "id": "05eb9fdc59a0ab6f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7b46ac31828f65dc",
+            "type": "leaf",
+            "pinned": true,
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Admin/Admin Dashboard.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "pinned": true,
+              "icon": "lucide-file",
+              "title": "Admin Dashboard"
+            }
+          },
+          {
+            "id": "2d982d887e39d304",
+            "type": "leaf",
+            "pinned": true,
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Homepage.md",
+                "mode": "preview",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "pinned": true,
+              "icon": "lucide-file",
+              "title": "Homepage"
+            }
+          },
+          {
+            "id": "62c8dbe02d34a9fb",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Named Characters & Beasts/Vormomli Bronzehand.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Vormomli Bronzehand"
+            }
+          },
+          {
+            "id": "6f9ec26016c968b6",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Session Notes/Season 4 - Ignatius Beckons/Session 37.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Session 37"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "df4417287a3689f4",
+    "type": "split",
+    "children": [
+      {
+        "id": "cc5ee500e3c10920",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "33d07f9a41dfed6f",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "a194b655ae32233d",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "Soph",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "becca5003556965d",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          },
+          {
+            "id": "08465d5fae817d71",
+            "type": "leaf",
+            "state": {
+              "type": "file-tree-view",
+              "state": {},
+              "icon": "sheets-in-box",
+              "title": "File Tree"
+            }
+          }
+        ],
+        "currentTab": 3
+      }
+    ],
+    "direction": "horizontal",
+    "width": 343.5
+  },
+  "right": {
+    "id": "8a89b070f138d311",
+    "type": "split",
+    "children": [
+      {
+        "id": "f407689f75d8bcbc",
+        "type": "tabs",
+        "dimension": 34.08450704225352,
+        "children": [
+          {
+            "id": "e5f73c027d48519c",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Homepage.md",
+                "collapseAll": true,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": false
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Homepage"
+            }
+          },
+          {
+            "id": "f7618d6c66edcf7a",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "b97f0c7e696acd1e",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Admin/Admin Dashboard.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Admin Dashboard"
+            }
+          },
+          {
+            "id": "e4d4606600201791",
+            "type": "leaf",
+            "state": {
+              "type": "advanced-tables-toolbar",
+              "state": {},
+              "icon": "spreadsheet",
+              "title": "Advanced Tables"
+            }
+          }
+        ],
+        "currentTab": 2
+      },
+      {
+        "id": "82019ce508555ac2",
+        "type": "tabs",
+        "dimension": 65.91549295774648,
+        "children": [
+          {
+            "id": "a2d56b85f3918653",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Admin/Admin Dashboard.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": false
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Admin Dashboard"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 350.5
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "homepage:Open homepage": false,
+      "graph:Open graph view": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "random-note:Open random note": false,
+      "switcher:Open quick switcher": false,
+      "obsidian42-brat:BRAT": true,
+      "digitalgarden:Digital Garden Publication Center": false,
+      "obsidian-5e-statblocks:Open Creature pane": true,
+      "file-tree-alternative:File Tree Alternative Plugin": true,
+      "obsidian-leaflet-plugin:Open Leaflet Map": true,
+      "templater-obsidian:Templater": true,
+      "table-editor-obsidian:Advanced Tables Toolbar": false,
+      "obsidian-regex-pipeline:Regex Rulesets": false
+    }
+  },
+  "active": "7b46ac31828f65dc",
+  "lastOpenFiles": [
+    "Other Information/Name Poison.md",
+    "Named Characters & Beasts/Dave McDuffin †.md",
+    "Other Information/Races/Human.md",
+    "Admin/Attachments/Vampire_mm5e.webp",
+    "Named Characters & Beasts/Important Characters/Galen Verix ‡.md",
+    "Admin/Attachments/Session 38 Edit.mp3",
+    "Groups & Factions/Prince of Fire.md",
+    "Locations/The Dawn Empire/Fairset Port.md",
+    "Gods & Heralds/Vaelrith/Fragment Of Vaelrith.md",
+    "Locations/The Dawn Empire/Old Earthgrog.md",
+    "Locations/Locations.md",
+    "Gods & Heralds/Gods & Heralds.md",
+    "Groups & Factions/Groups & Factions.md",
+    "History & Events/History & Events.md",
+    "Named Characters & Beasts/Named Characters & Beasts.md",
+    "Gods & Heralds/Lyira/Lyira.md",
+    "Gods & Heralds/Lyira",
+    "Gods & Heralds/Vaelrith/Vaelrith.md",
+    "Gods & Heralds/Vaelrith",
+    "Session Notes/Season 4 - Ignatius Beckons/Session 38.md",
+    "Gods & Heralds/Vaelrith.md",
+    "Locations/The Deadlands.md",
+    "Named Characters & Beasts/Dave McDuffin.md",
+    "Session Notes/Session 38.md",
+    "Session Notes/Session 36.md",
+    "Homepage.md",
+    "Other Information/Races/Vampire.md",
+    "Admin/Attachments/Bedine_and_D'tarig.webp",
+    "Admin/Attachments/ImagePlaceholder.png",
+    "Locations/OFC/OFC.md",
+    "Groups & Factions/Companions.md",
+    "Books, Documents & Artefacts/Kama Sutra.md",
+    "Named Characters & Beasts/Important Characters/PC Backstory Characters/Mordecai's Backstory & Family",
+    "Admin/Attachments/Orcus_AFR.webp",
+    "Admin/Attachments/MordProfilePic.jpg",
+    "Admin/Attachments/Hezrou-5e copy.jpg",
+    "Admin/Attachments/Screenshot 2025-02-13 at 6.26.58 pm.png",
+    "Admin/Attachments/halfbie 2.png",
+    "Admin/Attachments/Screen Shot 2025-02-09 at 3.16.44 pm.png",
+    "Admin/Attachments/Dungeon_Masters_guide_5e_-_Goblin_-_p107 copy.jpg",
+    "Other Information/Races",
+    "Named Characters & Beasts/Billingtons",
+    "Admin/CLI/items copy",
+    "Admin/CLI/objects",
+    "3-Mechanics/CLI/items",
+    "3-Mechanics/CLI/spells",
+    "Untitled.canvas",
+    "Untitled 1.canvas"
+  ]
+}

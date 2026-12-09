@@ -1,0 +1,294 @@
+{
+  "main": {
+    "id": "5324373015726ba8",
+    "type": "split",
+    "children": [
+      {
+        "id": "4835dc2b7e332b03",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0c0f730d52bfdccb",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Locations/Kearlin Atoll/Kearlin Atoll.md",
+                "mode": "source",
+                "backlinks": true,
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Kearlin Atoll"
+            }
+          }
+        ]
+      },
+      {
+        "id": "4288554c167692f9",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ad038e1c778eccf2",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Admin/Spell Links.md",
+                "mode": "source",
+                "backlinks": true,
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Spell Links"
+            }
+          },
+          {
+            "id": "1c46fd42e3b96da1",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Homepage.md",
+                "mode": "source",
+                "backlinks": true,
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Homepage"
+            }
+          },
+          {
+            "id": "9e4d886a44ebe528",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Named Characters & Beasts/Important Characters/Obeus Yelris.md",
+                "mode": "source",
+                "backlinks": true,
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Obeus Yelris"
+            }
+          }
+        ],
+        "currentTab": 2
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "df4417287a3689f4",
+    "type": "split",
+    "children": [
+      {
+        "id": "cc5ee500e3c10920",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "33d07f9a41dfed6f",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "a194b655ae32233d",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "tag:Location",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "becca5003556965d",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          },
+          {
+            "id": "227fe5fc34454519",
+            "type": "leaf",
+            "state": {
+              "type": "file-tree-view",
+              "state": {},
+              "icon": "sheets-in-box",
+              "title": "File Tree"
+            }
+          }
+        ],
+        "currentTab": 3
+      }
+    ],
+    "direction": "horizontal",
+    "width": 360.5
+  },
+  "right": {
+    "id": "8a89b070f138d311",
+    "type": "split",
+    "children": [
+      {
+        "id": "f407689f75d8bcbc",
+        "type": "tabs",
+        "dimension": 51.36674259681093,
+        "children": [
+          {
+            "id": "e5f73c027d48519c",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Admin/Admin Dashboard.md",
+                "collapseAll": true,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": false
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Admin Dashboard"
+            }
+          },
+          {
+            "id": "f7618d6c66edcf7a",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "b97f0c7e696acd1e",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Locations/Kearlin Atoll/Kearlin Atoll.md"
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Kearlin Atoll"
+            }
+          }
+        ],
+        "currentTab": 2
+      },
+      {
+        "id": "82019ce508555ac2",
+        "type": "tabs",
+        "dimension": 48.63325740318907,
+        "children": [
+          {
+            "id": "a2d56b85f3918653",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Locations/Kearlin Atoll/Kearlin Atoll.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": false
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Kearlin Atoll"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 258.5
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "homepage:Open homepage": false,
+      "graph:Open graph view": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "random-note:Open random note": false,
+      "switcher:Open quick switcher": false,
+      "obsidian42-brat:BRAT": true,
+      "digitalgarden:Digital Garden Publication Center": false,
+      "obsidian-5e-statblocks:Open Creature pane": true,
+      "file-tree-alternative:File Tree Alternative Plugin": true,
+      "obsidian-leaflet-plugin:Open Leaflet Map": true,
+      "templater-obsidian:Templater": true
+    }
+  },
+  "active": "0c0f730d52bfdccb",
+  "lastOpenFiles": [
+    "Locations/Kearlin Atoll/Paraton.md",
+    "Locations/Kearlin Atoll/Kearlin Atoll.md",
+    "Locations/Uvam Dynasty/Uvam Dynasty.md",
+    "Locations/OFC/Organisation of Free Cities (OFC).md",
+    "Session Notes/Session 26.md",
+    "The Party/Halfbie.md",
+    "Locations/Ehobel/Ehobel.md",
+    "Named Characters & Beasts/Important Characters/PC Backstory Characters/Arwen Gryffon.md",
+    "Named Characters & Beasts/Historically Significant  Characters/Agolin Winterbor.md",
+    "Locations/The Dawn Empire/The Dawn Empire.md",
+    "The Party/Other Party Members/Steve Ulan.md",
+    "Named Characters & Beasts/Mistrel †.md",
+    "Rowan.md",
+    "Homepage.md",
+    "Named Characters & Beasts/Important Characters/Obeus Yelris.md",
+    "Admin/Admin Dashboard.md",
+    "Session Notes/Season 3 - The Worst Diplomates/Session 25.md",
+    "Named Characters & Beasts/Serek The Quick.md",
+    "Named Characters & Beasts/Important Characters/PC Backstory Characters/Sera.md",
+    "Admin/Spell Links.md",
+    "Locations/The Amber Realms.md",
+    "Locations/The Dawn Empire/Rosehost.md",
+    "Admin/Templates/New Location.md",
+    "Locations/Kearlin Atoll/Teria.md",
+    "Locations/Kearlin Atoll/Thornlore.md",
+    "Locations/Kearlin Atoll/Totala.md",
+    "Locations/Kearlin Atoll",
+    "Admin/Attachments/ZephyrPP.png",
+    "sync.ffs_lock",
+    "Admin/Attachments/Favicon.svg",
+    "Admin/Attachments/Halfbie.png",
+    "Admin/Attachments/white_dragonborn_paladin_by_cptlande_dgxnwez-fullview.jpg",
+    "Admin/Attachments/Corvus.jpg",
+    "Admin/Attachments/AidenKnight.png",
+    "Admin/Attachments/SteveUlan.png",
+    "Admin/Scripts/getThisGameNum.js",
+    "Admin/Scripts/getNewSessionNumber.js",
+    "Admin/Scripts/getThisGameNum,js",
+    "Admin/Scripts",
+    "Admin/Templates",
+    "The Party/Other Party Members/Meta",
+    "The Party/The Korrigan",
+    "The Party/Other Party Members",
+    "Admin/Attachments/CapitalCityMarker.png",
+    "Admin/Attachments/Ehobel_Map.jpg",
+    "Admin/Attachments/Emerald_Swan.jpeg",
+    "Untitled.canvas",
+    "Untitled 1.canvas"
+  ]
+}

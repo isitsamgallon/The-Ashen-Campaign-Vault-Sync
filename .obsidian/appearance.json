@@ -1,0 +1,25 @@
+{
+  "accentColor": "",
+  "cssTheme": "ITS Theme",
+  "theme": "moonstone",
+  "translucency": false,
+  "enabledCssSnippets": [
+    "character-card",
+    "multicolumn",
+    "supercharged-links-gen",
+    "blockquote",
+    "wikicallout",
+    "tabbedcallout",
+    "hometab",
+    "TabsInObsidian",
+    "S - Encoded Fonts",
+    "Tab_Icons",
+    "FantasyFonts",
+    "Banner image",
+    "supercharged-links-gen 2",
+    "Gallery",
+    "dnd5e-only-statblock",
+    "dnd5e-compendium"
+  ],
+  "showRibbon": true
+}
