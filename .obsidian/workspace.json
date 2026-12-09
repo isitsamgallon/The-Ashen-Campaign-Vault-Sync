@@ -92,7 +92,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -216,7 +216,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Session Notes/09 Dangerous Deities/Session 71.md",
+                "file": "Named Characters & Beasts/Important Characters/Issac Bennett.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": false
               },
@@ -246,10 +246,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "340b9454077ff6a2",
+  "active": "7252ecc140f045bb",
   "lastOpenFiles": [
+    "Session Notes/09 Dangerous Deities/Session 6.md",
+    "Session Notes/09 Dangerous Deities/Session 71.md",
     "Session Notes/09 Dangerous Deities/Session 72.md",
-    "Session Notes/09 Dangerous Deities/Untitled.md",
     "Homepage.md",
     "Named Characters & Beasts/Important Characters/Issac Bennett.md",
     "Named Characters & Beasts/Important Characters/Kaelis Ignithar.md",
@@ -280,7 +281,6 @@
     "The Party/Aiden Knight.md",
     "Gods & Heralds/Somnora/Somnora.md",
     "Gods & Heralds/Gods & Heralds.md",
-    "Admin/Templates/New Nation.md",
     "Admin/Attachments/@Tulan_New.jpg.~tmp",
     "Admin/Attachments/@Tulan_New.jpg",
     "Admin/Attachments/@Uvam_New.jpg.~tmp",
