@@ -44,7 +44,7 @@ confusion without even blinking.
  “l assure you, l definitely have" 
  Despite their initial gut feeling, Halfbie was always a person who naively trusted that no one would intentionally deceive him - blindly trusting that Selene must be telling the truth and they had simply misremembered.
 “Is there anything that you took note of last time you were here?” Halfbie asked, leaning forward in their chair as the vampires beckoned them to come closer - as of she was about to tell him a big secret.
-“Spoilers.” she whispered playfully, like a cat playing with the mouse they were going to have for dinner. Her fangs gleamed in the dim light of the church as she smiled at them, content that she was going to leave him in the dark of whatever mystery war unfolding in the
+“Spoilers.” she whispered playfully, like a cat playing with the mouse they were going to have for dinner. Her fangs gleamed in the dim light of the church as she smiled at them, content that she was going to leave him in the dark of whatever mystery was unfolding in this strange church of Chronovorus.
 
  
 # Trivia & Notes
