@@ -34,7 +34,7 @@ The vampire was sat happily doing a sodoku-like puzzle as the young wizard joine
 "No, how did you know?"
 "I- just a hunch " She chuckled, mostly to herself before closing the book and turning to face the wizard properly. "l presume you would like some help?"
 Halfbie shrugged as they looked up at the undead woman, his eyes full of curiosity.
-"I was kind of interested in why you didn't want to come explore with us?" It was extremely hard not to telI Halfbie All he asked of you when their Child-like Innocence 
+"I was kind of interested in why you didn't want to come explore with us?" It was extremely hard not to telI Halfbie all he asked of you when their child-like innocence wasSo
 # Trivia & Notes
 - 
 
