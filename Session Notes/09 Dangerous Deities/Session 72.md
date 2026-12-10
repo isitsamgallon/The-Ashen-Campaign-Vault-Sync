@@ -28,8 +28,8 @@ they turned back to the group, as if they had made a game changing inference tha
 ”I'm gonna be really honest. Chenris' gut reaction is always to like take mic out of you, but because I have his memories, it kind of bleeds back into me." Their voice shook as he spoke, clearly they were finding the transition into being the only person in his head difficult. “And now I feel really bad that I was going to insult you."  Tear shone in his purple eyes as his hands trembled, barely able to look Mord in the eye. The tiefling wasn't quite used to this honest display of emotion, their entertainer persona taking over so they didn't have to confront the sticky, uncomfortable feeling that was being laid out by their party member. 
 “Aww. If it makes you feel any better. My gut reaction is to do the exact same, but that's nothing to do with Chenris." As soon as the words left their painted lips, Mordecai had the sinking feeling of regret - watching Halfbie's turmoiled look shatter into hurt. The words "you're mean." were spoken so quietly and yet they hit Mordecai right in the soul. Before Mord could backtrack, Halfbie had already left to find solace in the vampire Selene.
 
-The vampire was sat happily doing a sodoku-like puzzle as the young wizard joined her. Halfbie, forever the overachiever, couldn't stop himself from helping to solve a few squares of the puzzle as the vampire watched with a bemused look on her pale face.
-"You didn't have a lot of friends growing up, did you?"
+The vampire was sat happily doing a sodoku-like puzzle as the young wizard joined her. Halfbie, forever the overachiever, couldn't stop himself from helping to solve a few squares of the puzzle as the vampire watched with a bewildered look on her pale face.
+"You didn't have a lot of friends growing up, did you?" She mused as the boy worked
 
 
  
