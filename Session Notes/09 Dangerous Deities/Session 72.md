@@ -42,11 +42,4 @@ Halfbie shrugged as they looked up at the undead woman, his eyes full of curiosi
 confusion without even blinking.
 “No you haven't." Halfbie couldn't help but correct her, sure that she had previously told them the opposite was true when they first arrived at the church.
  “l assure you, l definitely have" 
-
-
- 
-# Trivia & Notes
-- 
-
-# Footnotes
-
+ Despite their initial gut feeling, Halfbie was always a person who naively trusted that no one would intentionally deceive him - blindly trusting that Selene must be telling the truth and they had simply misremembere
