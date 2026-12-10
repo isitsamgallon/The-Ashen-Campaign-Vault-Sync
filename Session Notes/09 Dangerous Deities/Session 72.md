@@ -32,7 +32,7 @@ Halfbie had to stop themself from reflexively making a jab at the bard which did
 The vampire was sat happily doing a sodoku-like puzzle as the young wizard joined her. Halfbie, forever the overachiever, couldn't stop himself from helping to solve a few squares of the puzzle as the vampire watched with a bewildered look on her pale face.
 "You didn't have a lot of friends growing up, did you?" She mused as the boy's nose scrunched as they tried a new combination of numbers.
 "No, how did you know?"
-
+"I- just a hunch " She chuckled
 
  
 # Trivia & Notes
