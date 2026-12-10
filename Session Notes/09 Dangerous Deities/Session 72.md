@@ -42,4 +42,13 @@ Halfbie shrugged as they looked up at the undead woman, his eyes full of curiosi
 confusion without even blinking.
 “No you haven't." Halfbie couldn't help but correct her, sure that she had previously told them the opposite was true when they first arrived at the church.
  “l assure you, l definitely have" 
- Despite their initial gut feeling, Halfbie was always a person who naively trusted that no one would intentionally deceive him - blindly trusting that Selene must be telling the truth and they had simply misremembere
+ Despite their initial gut feeling, Halfbie was always a person who naively trusted that no one would intentionally deceive him - blindly trusting that Selene must be telling the truth and they had simply misremembered.
+“Is there anything that you took note of last time you were here?” Halfbie asked, leaning forward in their chair as the vampires beckoned them to come closer - as of she was about to tell him a big secret.
+“Spoilers.” she whispered playfully, like a cat playing with the mouse they were going to have for dinner. Her fangs gleamed in the dim light of the church as she smiled at them, content that she was going to leave him in the dark of whatever mystery war unfolding in the
+
+ 
+# Trivia & Notes
+- 
+
+# Footnotes
+
