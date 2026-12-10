@@ -30,11 +30,15 @@ Halfbie had to stop themself from reflexively making a jab at the bard which did
 “Aww. If it makes you feel any better. My gut reaction is to do the exact same, but that's nothing to do with Chenris." As soon as the words left their painted lips, Mordecai had the sinking feeling of regret - watching Halfbie's turmoiled look shatter into hurt. The words "you're mean." were spoken so quietly and yet they hit Mordecai right in the soul. Before Mord could backtrack, Halfbie had already left to find solace in the vampire Selene.
 
 The vampire was sat happily doing a sodoku-like puzzle as the young wizard joined her. Halfbie, forever the overachiever, couldn't stop himself from helping to solve a few squares of the puzzle as the vampire watched with a bewildered look on her pale face.
-"You didn't have a lot of friends growing up, did you?" She mused as the boy's nose scrunched as they tried a new combination of numbers.
-"No, how did you know?"
+"You didn't have a lot of friends growing up, did you?" She mused as the boy's nose scrunched as they tried a new combination of   
+    "No, how did you know?"
 "I- just a hunch " She chuckled, mostly to herself before closing the book and turning to face the wizard properly. "l presume you would like some help?"
 Halfbie shrugged as they looked up at the undead woman, his eyes full of curiosity.
-"I was kind of interested in why you didn't want to come explore with us?" It was extremely hard not to telI Halfbie all he asked of you when their child-like innocence wasSo
+"I was kind of interested in why you didn't want to come explore with us?" It was extremely hard not to telI Halfbie all he asked of you when their child-like innocence was so    
+    "I have been here already.” The vampire was eerily still as she replied, 
+
+
+ 
 # Trivia & Notes
 - 
 
