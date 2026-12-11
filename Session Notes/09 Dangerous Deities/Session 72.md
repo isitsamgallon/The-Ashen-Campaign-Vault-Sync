@@ -46,10 +46,12 @@ confusion without even blinking.
 “Is there anything that you took note of last time you were here?” Halfbie asked, leaning forward in their chair as the vampires beckoned them to come closer - as of she was about to tell him a big secret.
 “Spoilers.” she whispered playfully, like a cat playing with the mouse they were going to have for dinner. Her fangs gleamed in the dim light of the church as she smiled at them, content that she was going to leave him in the dark of whatever mystery was unfolding in this strange church of Chronovorus. Selene winked at the young wizard before returning to her puzzle, leaving them to wonder what on earth she was on about.
 
-While this exchange was happening, the rest of the party was searching for
+While this exchange was happening, the rest of the party was searching for any kind of secret passages like there were in the last Deadlands church they were in. Drache stared down the well, watching the shallow water ripple as he threw a pebble down to judge how deep the drop would be - determining the drop to be around 80ft. The dragonborne was about to tell the rest of the party when he was bumped into by Mordecai with their eyes closed and hands outstretched muttering to himself about the God of time.
+“What are you doing??” He asked as the tiefling paused by the well, their green eyes flinging open as magical energy crackled behind them.
+"There is definitely something funky going on with this well...Outstretching my energy towards it felt like I was going to have a wild magic surge or something." Hearing this, Halfbie came over to investigate
 
  
-# Trivia & Notes
+# Trivia & Notes 
 - 
 
 # Footnotes
