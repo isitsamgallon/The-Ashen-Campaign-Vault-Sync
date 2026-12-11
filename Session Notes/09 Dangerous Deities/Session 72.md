@@ -48,7 +48,9 @@ confusion without even blinking.
 
 While this exchange was happening, the rest of the party was searching for any kind of secret passages like there were in the last Deadlands church they were in. Drache stared down the well, watching the shallow water ripple as he threw a pebble down to judge how deep the drop would be - determining the drop to be around 80ft. The dragonborne was about to tell the rest of the party when he was bumped into by Mordecai with their eyes closed and hands outstretched muttering to himself about the God of time.
 “What are you doing??” He asked as the tiefling paused by the well, their green eyes flinging open as magical energy crackled behind them.
-"There is definitely something funky going on with this well...Outstretching my energy towards it felt like I was going to have a wild magic surge or something." Hearing this, Halfbie came over to investigate
+"There is definitely something funky going on with this well...Outstretching my energy towards it felt like I was going to have a wild magic surge or something." Hearing this, Halfbie came over to join the investigation. Before he had even reached the others, his spellbook was already in hand as he summoned his manifest mind. The spectral head of Chenris' old teacher appeared and flew straight down the well - before any spoil sport tieflings could stop them.
+
+Darkness enveloped the head as it descended
 
  
 # Trivia & Notes 
