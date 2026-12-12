@@ -22,7 +22,38 @@ attendance:
 # Full Session Notes
 Session is being written by [[Rowan Hales]]
 
-# Trivia & Notes
+Once the party had finished their detailed reading of the vampiric research notes, they looked at each other quizzically none of them could determine the parameters of the experiments, let alone what they were trying to achieve. Mordecai, determined to get some further detail from the text, took the book and leafed through the pages. The red tiefling gasped dramatically as
+they turned back to the group, as if they had made a game changing inference that no one else had been able to determine.
+"So my masterful deduction says that the research from the vampire church...is to do with
+vampires." The party was stunned into silence as they looked between the book and the ornate bard, unable to determine if the shock was from the tiefling willingly reading a book or using their brain for once. Feeling a little uneasy in the shock Mord added, “See I can I can be smart sometimes!" punctuated by an awkward chuckle.
+Halfbie had to stop themself from reflexively making a jab at the bard which did not go unnoticed, earning them a quizzical look.
+”I'm gonna be really honest. Chenris' gut reaction is always to like take mic out of you, but 
+because I have his memories, it kind of bleeds back into me." Their voice shook as he spoke, clearly they were finding the transition into being the only person in his head difficult. “And now I feel really bad that I was going to insult you."  Tear shone in his purple eyes as his hands trembled, barely able to look Mord in the eye. The tiefling wasn't quite used to this honest display of emotion, their entertainer persona taking over so they didn't have to confront the sticky, uncomfortable feeling that was being laid out by their party member. 
+“Aww. If it makes you feel any better. My gut reaction is to do the exact same, but that's nothing
+to do with Chenris." As soon as the words left their painted lips, Mordecai had the sinking feeling of regret - watching Halfbie's turmoiled look shatter into hurt. The words "you're mean." were spoken so quietly and yet they hit Mordecai right in the soul. Before Mord could backtrack, Halfbie had already left to find solace in the vampire Selene.
+
+The vampire was sat happily doing a sodoku-like puzzle as the young wizard joined her. Halfbie, forever the overachiever, couldn't stop himself from helping to solve a few squares of the puzzle as the vampire watched with a bewildered look on her pale face.
+"You didn't have a lot of friends growing up, did you?" She mused as the boy's nose scrunched as they tried a new combination of   
+"No, how did you know?"
+"I- just a hunch " She chuckled, mostly to herself before closing the book and turning to face the wizard properly. "l presume you would like some help?"
+Halfbie shrugged as they looked up at the undead woman, his eyes full of curiosity.
+"I was kind of interested in why you didn't want to come explore with us?" It was extremely hard not to telI Halfbie all he asked of you when their child-like innocence was so    
+"I have been here already.” The vampire was eerily still as she replied, observing Halfbie's 
+confusion without even blinking.
+“No you haven't." Halfbie couldn't help but correct her, sure that she had previously told them the opposite was true when they first arrived at the church.
+ “l assure you, l definitely have" 
+ Despite their initial gut feeling, Halfbie was always a person who naively trusted that no one would intentionally deceive him - blindly trusting that Selene must be telling the truth and they had simply misremembered.
+“Is there anything that you took note of last time you were here?” Halfbie asked, leaning forward in their chair as the vampires beckoned them to come closer - as of she was about to tell him a big secret.
+“Spoilers.” she whispered playfully, like a cat playing with the mouse they were going to have for dinner. Her fangs gleamed in the dim light of the church as she smiled at them, content that she was going to leave him in the dark of whatever mystery was unfolding in this strange church of Chronovorus. Selene winked at the young wizard before returning to her puzzle, leaving them to wonder what on earth she was on about.
+
+While this exchange was happening, the rest of the party was searching for any kind of secret passages like there were in the last Deadlands church they were in. Drache stared down the well, watching the shallow water ripple as he threw a pebble down to judge how deep the drop would be - determining the drop to be around 80ft. The dragonborne was about to tell the rest of the party when he was bumped into by Mordecai with their eyes closed and hands outstretched muttering to himself about the God of time.
+“What are you doing??” He asked as the tiefling paused by the well, their green eyes flinging open as magical energy crackled behind them.
+"There is definitely something funky going on with this well...Outstretching my energy towards it felt like I was going to have a wild magic surge or something." Hearing this, Halfbie came over to join the investigation. Before he had even reached the others, his spellbook was already in hand as he summoned his manifest mind. The spectral head of Chenris' old teacher appeared and flew straight down the well - before any spoil sport tieflings could stop them.
+
+Darkness enveloped the head as it descended
+
+ 
+# Trivia & Notes 
 - 
 
 # Footnotes

@@ -138,6 +138,30 @@
               "icon": "lucide-file",
               "title": "Gallery"
             }
+          },
+          {
+            "id": "72caf99d921aa07e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Other Information/Races/Dragonborn.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Dragonborn"
+            }
           }
         ]
       }
@@ -295,11 +319,12 @@
   },
   "active": "0be0f0d25b93cd20",
   "lastOpenFiles": [
+    "Other Information/Races/Races.md",
+    "Session Notes/09 Dangerous Deities/Session 72.md",
+    "Homepage.md",
     "Named Characters & Beasts/Important Characters/Kaelis Ignithar.md",
     "Gallery.md",
-    "Homepage.md",
     "Named Characters & Beasts/Important Characters/Issac Bennett.md",
-    "Session Notes/09 Dangerous Deities/Session 72.md",
     "Named Characters & Beasts/Important Characters/Haldir Heleyarus.md",
     "Admin/Attachments/Haldir Heleyarus portrait.png.~tmp",
     "Admin/Attachments/Haldir Heleyarus portrait.png",
@@ -327,7 +352,6 @@
     "Gods & Heralds/Somnora/Somnora.md",
     "Gods & Heralds/Gods & Heralds.md",
     "Admin/Templates/New Nation.md",
-    "Locations/The Forest of Rhen/The Forest of Rhen.md",
     "Admin/Attachments/@Tulan_New.jpg.~tmp",
     "Admin/Attachments/@Tulan_New.jpg",
     "Admin/Attachments/@Uvam_New.jpg.~tmp",
