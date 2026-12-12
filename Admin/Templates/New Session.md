@@ -21,13 +21,7 @@ attendance:
 #INFORMATION_MISSING_OR_OUT-OF-DATE 
 
 # Full Session Notes
-
-
-
-
-
-
-
+`=this.Summary`
 
 
 

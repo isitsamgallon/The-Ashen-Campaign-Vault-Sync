@@ -1,14 +1,28 @@
 ---
 tags:
-  - Undiscovered
+  - Discovered
 Nation: The Deadlands
 dg-publish: true
 city type: Unknown/Unclear
 icon: place
-discovery: Undiscovered
+discovery: Discovered
 ---
-### Overview
-A place in [[The Deadlands]].
+### Description
+A medium-sized abandoned church found in [[The Deadlands]]. The main hall is comprised of rows of dilapidated pews facing a large well-like structure which is too deep to see to the bottom. 
+
+On the right-hand side was an open vault that contained over 1000 ancient [[Money|gold]] coins that were cursed. If the user took any of them, they would be forced to spend all of their [[money]] on scientific research. The room on the left led to some form of testing room and barracks where a research journal was found. The journal was written in ancient vampiric, and it detailed what seemed to be experiments that seemed to keep failing. The final page, which was splattered in blood, discusses how the researchers were sure that [[Marcel]] would not be happy with their progress. 
+
+### The Laboratory
+#### Central Room
+80 ft under the well was a laboratory with 5 large rooms in it. The main and central one was a circular room with 6 large tanks containing various creatures, including a [[vampire]] who, although weak, remained resolute that it was for the good of her people and an [[Ash Spawn]] leading [[Halfbie]] to suspect that the researchers were investigating long/eternal life. 
+
+On another wall there were two small boxes each containing 5 buttons many of the buttons tornado on lights in the large containers revealing the creature trapped inside. Another would grab the test subjects. Another would activate a saw that would chop of their feet, only for them to grow back. The last would take a blood sample form the creatures. 
+
+Finally, in the middle of the room was a small pool of water with a keyhole in it. 
+
+#### Room To The South
+Was a cafeteria with a small kitchen attached to it. Notably, the kitchen had a microwave-like device that dispensed halfling blood and mushroom soup on the push of a button. 
+
 
 ### History & Mentions
 ```dataview

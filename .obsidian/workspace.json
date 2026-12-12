@@ -73,7 +73,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Session Notes/09 Dangerous Deities/Session 72.md",
+                "file": "Locations/The Deadlands/Celui D'origine.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -88,7 +88,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Session 72"
+              "title": "Celui D'origine"
             }
           },
           {
@@ -288,7 +288,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Session Notes/09 Dangerous Deities/Session 72.md",
+                "file": "Locations/The Deadlands/Celui D'origine.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": false
               },
@@ -320,8 +320,9 @@
   },
   "active": "963bdc060c586d61",
   "lastOpenFiles": [
-    "Homepage.md",
     "Session Notes/09 Dangerous Deities/Session 72.md",
+    "Admin/Templates/New Session.md",
+    "Homepage.md",
     "Other Information/Races/Races.md",
     "Named Characters & Beasts/Important Characters/Kaelis Ignithar.md",
     "Gallery.md",
@@ -352,7 +353,6 @@
     "The Party/Aiden Knight.md",
     "Gods & Heralds/Somnora/Somnora.md",
     "Gods & Heralds/Gods & Heralds.md",
-    "Admin/Templates/New Nation.md",
     "Admin/Attachments/@Tulan_New.jpg.~tmp",
     "Admin/Attachments/@Tulan_New.jpg",
     "Admin/Attachments/@Uvam_New.jpg.~tmp",
