@@ -16,13 +16,24 @@ On the right-hand side was an open vault that contained over 1000 ancient [[Mone
 #### Central Room
 80 ft under the well was a laboratory with 5 large rooms in it. The main and central one was a circular room with 6 large tanks containing various creatures, including a [[vampire]] who, although weak, remained resolute that it was for the good of her people and an [[Ash Spawn]] leading [[Halfbie]] to suspect that the researchers were investigating long/eternal life. 
 
-On another wall there were two small boxes each containing 5 buttons many of the buttons tornado on lights in the large containers revealing the creature trapped inside. Another would grab the test subjects. Another would activate a saw that would chop of their feet, only for them to grow back. The last would take a blood sample form the creatures. 
+On another wall, two small boxes sat, each with 5 buttons; many of the buttons turned on lights in the large containers, revealing the creature trapped inside. Another would grab the test subjects. Another would activate a saw that would chop off their feet, only for them to grow back. The last would take a blood sample from the creatures. 
 
 Finally, in the middle of the room was a small pool of water with a keyhole in it. 
+
+#### Room To The North
+This room contained a large number of guns that looked a lot more futuristic than the usual thunder guns [[The Party]]/the world was used to. To the left was a slightly smaller room attached to this, with what we would know as Kevlar plating, a small glass table with built-in lighting, and a table with a key on it. This Key opens the trap door in the central room. 
+
+#### Room to the West 
+This room contained a large metal machine that we would know as a petrol generator. The room also had a large number of red containers with a strange-smelling liquid inside them. [[the party]] eventually figured out that this was petrol and would power the generator and therefore the rest of the lab. When the generator was turned on, the rest of the lab turned on, allowing them to interact with all the buttons in the central room, as well as the microwave-like device in the room to the south.
+
+#### Room To The East 
+This room was the scientists' sleeping quarters. There were a few diaries in ancient Vampiric, but they didn't contain much information [[the party]] hadn't already gathered. 
 
 #### Room To The South
 Was a cafeteria with a small kitchen attached to it. Notably, the kitchen had a microwave-like device that dispensed halfling blood and mushroom soup on the push of a button. 
 
+#### The Hidden Room
+[[Halfbie]] eventually used the key found in the Northern Room and opened a trap door that, instead of flipping open, started mechanically moving them all down into a much larger and darker cave. Eventually, the platform finally stopped as they reached a raised metal platform and one final large container with a singular button. Once pushed, the container opened to reveal [[Issac Bennett]].
 
 ### History & Mentions
 ```dataview

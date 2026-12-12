@@ -163,8 +163,7 @@
               "title": "Dragonborn"
             }
           }
-        ],
-        "currentTab": 3
+        ]
       }
     ],
     "direction": "vertical"
@@ -288,7 +287,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Locations/The Deadlands/Celui D'origine.md",
+                "file": "Homepage.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": false
               },
@@ -318,7 +317,7 @@
       "digitalgarden:Digital Garden Publication Center": false
     }
   },
-  "active": "963bdc060c586d61",
+  "active": "0be0f0d25b93cd20",
   "lastOpenFiles": [
     "Session Notes/09 Dangerous Deities/Session 72.md",
     "Admin/Templates/New Session.md",
