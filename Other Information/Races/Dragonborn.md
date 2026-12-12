@@ -1,5 +1,7 @@
 ---
 dg-publish: true
+aliases:
+  - dragonborne
 ---
 
  >[!infobox]

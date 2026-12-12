@@ -163,7 +163,8 @@
               "title": "Dragonborn"
             }
           }
-        ]
+        ],
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -287,7 +288,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Homepage.md",
+                "file": "Session Notes/09 Dangerous Deities/Session 72.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": false
               },
@@ -317,11 +318,11 @@
       "digitalgarden:Digital Garden Publication Center": false
     }
   },
-  "active": "0be0f0d25b93cd20",
+  "active": "963bdc060c586d61",
   "lastOpenFiles": [
-    "Other Information/Races/Races.md",
-    "Session Notes/09 Dangerous Deities/Session 72.md",
     "Homepage.md",
+    "Session Notes/09 Dangerous Deities/Session 72.md",
+    "Other Information/Races/Races.md",
     "Named Characters & Beasts/Important Characters/Kaelis Ignithar.md",
     "Gallery.md",
     "Named Characters & Beasts/Important Characters/Issac Bennett.md",
