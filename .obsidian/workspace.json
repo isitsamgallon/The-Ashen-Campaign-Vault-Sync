@@ -34,133 +34,13 @@
             }
           },
           {
-            "id": "a1eefea3ff36b671",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Named Characters & Beasts/Important Characters/Kaelis Ignithar.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "Kaelis Ignithar"
-            }
-          },
-          {
-            "id": "9cecf30a4a681d23",
+            "id": "7fc8026fd2494918",
             "type": "leaf",
             "state": {
               "type": "digital-garden-publication-center",
               "state": {},
               "icon": "book-up",
               "title": "Publication Center"
-            }
-          },
-          {
-            "id": "963bdc060c586d61",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Locations/The Deadlands/Celui D'origine.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "Celui D'origine"
-            }
-          },
-          {
-            "id": "7252ecc140f045bb",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Named Characters & Beasts/Important Characters/Issac Bennett.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "Issac Bennett"
-            }
-          },
-          {
-            "id": "6dbd6a51fadba035",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Gallery.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "Gallery"
-            }
-          },
-          {
-            "id": "72caf99d921aa07e",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Other Information/Races/Dragonborn.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "Dragonborn"
             }
           }
         ]
@@ -319,13 +199,15 @@
   },
   "active": "0be0f0d25b93cd20",
   "lastOpenFiles": [
-    "Session Notes/09 Dangerous Deities/Session 72.md",
-    "Admin/Templates/New Session.md",
-    "Homepage.md",
-    "Other Information/Races/Races.md",
     "Named Characters & Beasts/Important Characters/Kaelis Ignithar.md",
+    "Other Information/Races/Dragonborn.md",
     "Gallery.md",
     "Named Characters & Beasts/Important Characters/Issac Bennett.md",
+    "Locations/The Deadlands/Celui D'origine.md",
+    "Homepage.md",
+    "Session Notes/09 Dangerous Deities/Session 72.md",
+    "Admin/Templates/New Session.md",
+    "Other Information/Races/Races.md",
     "Named Characters & Beasts/Important Characters/Haldir Heleyarus.md",
     "Admin/Attachments/Haldir Heleyarus portrait.png.~tmp",
     "Admin/Attachments/Haldir Heleyarus portrait.png",
@@ -350,8 +232,6 @@
     "The Party/Other Party Members/Meta/Sam Gallon.md",
     "Named Characters & Beasts/Freya Knight.md",
     "The Party/Aiden Knight.md",
-    "Gods & Heralds/Somnora/Somnora.md",
-    "Gods & Heralds/Gods & Heralds.md",
     "Admin/Attachments/@Tulan_New.jpg.~tmp",
     "Admin/Attachments/@Tulan_New.jpg",
     "Admin/Attachments/@Uvam_New.jpg.~tmp",
