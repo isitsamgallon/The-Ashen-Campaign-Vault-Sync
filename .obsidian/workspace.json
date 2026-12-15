@@ -42,8 +42,33 @@
               "icon": "book-up",
               "title": "Publication Center"
             }
+          },
+          {
+            "id": "d0e9a2e5396fbdb1",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Session Notes/09 Dangerous Deities/Session 72.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Session 72"
+            }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -167,7 +192,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Homepage.md",
+                "file": "Session Notes/09 Dangerous Deities/Session 72.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": false
               },
@@ -197,14 +222,15 @@
       "digitalgarden:Digital Garden Publication Center": false
     }
   },
-  "active": "0be0f0d25b93cd20",
+  "active": "d0e9a2e5396fbdb1",
   "lastOpenFiles": [
+    "Admin/Attachments/Wowee_Map.png",
+    "Homepage.md",
     "Named Characters & Beasts/Important Characters/Kaelis Ignithar.md",
     "Other Information/Races/Dragonborn.md",
     "Gallery.md",
     "Named Characters & Beasts/Important Characters/Issac Bennett.md",
     "Locations/The Deadlands/Celui D'origine.md",
-    "Homepage.md",
     "Session Notes/09 Dangerous Deities/Session 72.md",
     "Admin/Templates/New Session.md",
     "Other Information/Races/Races.md",
@@ -231,7 +257,6 @@
     "The Party.base",
     "The Party/Other Party Members/Meta/Sam Gallon.md",
     "Named Characters & Beasts/Freya Knight.md",
-    "The Party/Aiden Knight.md",
     "Admin/Attachments/@Tulan_New.jpg.~tmp",
     "Admin/Attachments/@Tulan_New.jpg",
     "Admin/Attachments/@Uvam_New.jpg.~tmp",
