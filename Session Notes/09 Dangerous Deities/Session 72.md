@@ -19,6 +19,7 @@ attendance:
 # Session Summary 
 #INFORMATION_MISSING_OR_OUT-OF-DATE 
 
+The Party further explored the Church of Chronovorus and found a strange passageway underneath the well in the centre of the building. The party struggled through a strange Series of Puzzles Before discoveringA strangeMan
 # Full Session Notes
 Session is being written by [[Rowan Hales]]
 
@@ -50,9 +51,21 @@ While this exchange was happening, the rest of the party was searching for any k
 “What are you doing??” He asked as the tiefling paused by the well, their green eyes flinging open as magical energy crackled behind them.
 "There is definitely something funky going on with this well...Outstretching my energy towards it felt like I was going to have a wild magic surge or something." Hearing this, Halfbie came over to join the investigation. Before he had even reached the others, his spellbook was already in hand as he summoned his manifest mind. The spectral head of Chenris' old teacher appeared and flew straight down the well - before any spoil sport tieflings could stop them.
 
-Darkness enveloped the head as it descended
+Darkness enveloped the head as it descended, though a carefully timed firebolt illuminated the area enough to show Halfbie the secret passage the party had so craved to find. As the light dissipated, the wizard just about could make out strange, glass, bulb-like protrusions emerging out of the ceiling. Coils of metal glinted from the inside of the bulb before Halfbie's light spell had ran out. Viktor's brow furrowed as Halfbie explained their predicament with there being seemingly no torches around to provide sustained light necessary for further investigation. The vampire shrugged before nonchalantly walking down the vertical well wall. Mord and Drache exchanged a surprised and bewildered look as Viktor descended.
+"Since when had he been able to do that?!" Mord whispered to Drache who simply shrugged.
+"I have no clue man..." The dragonborne's gruff reply echoed down the well as they watched Victor reach the ankle deep water.
 
- 
+"How the fuck are we meant to get down there as well, anyone got feather fall?" The tiefling looked pointedly at the wizard's spellbook as he shook his head, resulting in Mordecai stamping their foot in frustration - "_what's the point in having a wizard of they can't do exactly what you want them to do_" they thought as their painted lips pursed into a pout.
+"Mordecai, could you come over here for a second?" Selene piped up from her pew, beckoning the sorcerer to come into her range. 
+"Misty step for me.” As soon as the chaotic wild magic left Mord's body, Selene harnessed it with practiced perfection.  Mordecai appeared at the bottom of the well as intended, however the orientation of their descent was less than ideal
+"I promise I didn't mean for you to go face down in the water…Drache do you want down too?" After witnessing her magical prowess, the dragonborne agreed without questioning - she said she didn't mean to therefore she definitely has his best interest at heart...right?  Before the big guy had the chance to think through her motivations any further, Drache was pushed down the well, with Mordecai breaking his fall. Halfbie watched in horror as he opened his dimension door which would have allowed Drache to enter with him - saving both Drache and Mord from the collective damage that the barbarian's fall entailed.
+
+
+
+
+
+
+ .
 # Trivia & Notes 
 - 
 
