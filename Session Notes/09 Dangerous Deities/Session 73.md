@@ -1,0 +1,32 @@
+---
+Summary: The session is still being written by Sam.
+Part: 9th Saga - Dangerous Deities
+type: session
+sessionNum: 73
+dg-publish: true
+icon: session
+attendance:
+  - "[[Sam Gallon]]"
+  - "[[Rowan Hales]]"
+  - "[[Tom Brothers]]"
+  - "[[Caleb Hamlet]]"
+  - "[[Jae Knight]]"
+---
+# Session Information
+**Session Date:** 23rd Dec 2026 
+**Saga**: `=this.Part` 
+**Attendance**: `=this.attendance`
+
+# Session Summary 
+#INFORMATION_MISSING_OR_OUT-OF-DATE 
+
+# Full Session Notes
+`=this.Summary` 
+
+
+
+# Trivia & Notes
+- 
+
+# Footnotes
+
