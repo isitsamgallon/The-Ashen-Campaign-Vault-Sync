@@ -19,7 +19,7 @@ cover: "![[SeraphinaGlass.png]]"
 > | Type | Stat |
 > | :----: | --- |
 > | Race | God |
-> | Specialties | Compassion, Healing, Protection, Mercy, and Fate |
+> | Specialities | Compassion, Healing, Protection, Mercy, and Fate |
 > | Titles | **The Compassionate One, Bringer of Health** |
 > | Typcial Alignment | Evil |
 > | Pronouns | She/ Her |

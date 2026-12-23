@@ -18,7 +18,7 @@ cover: "![[VaelrithWeb.png]]"
 > | Type | Stat |
 > | :----: | --- |
 > | Race | God |
-> | Specialties | Death, Silence, Endings, Memory, and the Afterlife |
+> | Specialities | Death, Silence, Endings, Memory, and the Afterlife |
 > | Titles | **God of Death, Silence and Endings** |
 > | Typical Alignment | Neutral |
 > | Pronouns | He/ Him |

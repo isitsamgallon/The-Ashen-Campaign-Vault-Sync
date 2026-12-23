@@ -20,7 +20,7 @@ cover: "![[EldarosGlass.png]]"
 > | Type | Stat |
 > | :----: | --- |
 > | Race | God |
-> | Specialties | Nature, Balance, Equilibrium, Renewal, and Preservation |
+> | Specialities | Nature, Balance, Equilibrium, Renewal, and Preservation |
 > | Titles | **The Verdant Arbiter, Bringer of Balance** |
 > | Typical Alignment | Neutral |
 > | Pronouns | He/ Him |

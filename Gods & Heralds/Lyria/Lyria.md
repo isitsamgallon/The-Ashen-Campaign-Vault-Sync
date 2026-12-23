@@ -24,7 +24,7 @@ cover: "![[LyraGlass.png]]"
 > | Type | Stat |
 > | :----: | --- |
 > | Race | God |
-> | Specialties | Love, Passion, Desire, Seduction, Unity, and Betrayal |
+> | Specialities | Love, Passion, Desire, Seduction, Unity, and Betrayal |
 > | Titles | **Goddess of Love, Passion, Desire, and Betrayal** |
 > | Typical Alignment | Neutral |
 > | Pronouns | She/ Her |

@@ -8,6 +8,7 @@ nickname: The Keeper of Dreams & Archivist of Memories
 heralds: Angel Under The Well
 realm: The Slumbering Veil
 cover: "![[SommnoraGlass.png]]"
+aka: Ace of Spades
 ---
 > [!infobox]
 > 
@@ -19,8 +20,9 @@ cover: "![[SommnoraGlass.png]]"
 > | Type | Stat |
 > | :----: | --- |
 > | Race | God |
-> | Specialties | Dreams, Sleep, Secrets, Illusion, and the Unconscious |
+> | Specialities | Dreams, Sleep, Secrets, Illusion, and the Unconscious |
 > | Titles | **The Keeper of Dreams and Memories** |
+> | Other Names | `=this.aka` |
 > | Typcial Alignment | Neutral |
 > | Pronouns | She/ Her  |
 > | Celestial Realm | [[The Slumbering Veil]] |

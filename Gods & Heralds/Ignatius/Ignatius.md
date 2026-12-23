@@ -19,7 +19,7 @@ cover: "![[IgnatiusGlass.png]]"
 > | Type | Stat |
 > | :----: | --- |
 > | Race | God |
-> | Specialties | Fire, Destruction, Purification, Rebirth, and Wrath |
+> | Specialities | Fire, Destruction, Purification, Rebirth, and Wrath |
 > | Titles | **The Cleansing Flame, Destroyer of worlds** |
 > | Typcial Alignment | Evil |
 > | Pronouns | He/ Him |

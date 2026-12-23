@@ -25,7 +25,7 @@ race: God
 > | Type | Stat |
 > | :----: | --- |
 > | Race | God |
-> | Speciality | Light, Knowledge, Hope, and Enlightenment |
+> | Specialities | Light, Knowledge, Hope, and Enlightenment |
 > | Titles | **The God of Light, Bringer of Knowledge** |
 > | Typical Alignment | Good |
 > | Pronouns | He/ Him|
