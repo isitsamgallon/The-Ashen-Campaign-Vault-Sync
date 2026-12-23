@@ -73,7 +73,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Session Notes/09 Dangerous Deities/Session 73.md",
+                "file": "Locations/The Deadlands/La Garde De Nuit.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -88,11 +88,11 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Session 73"
+              "title": "La Garde De Nuit"
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -216,7 +216,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Session Notes/09 Dangerous Deities/Session 73.md",
+                "file": "Session Notes/09 Dangerous Deities/Session 72.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": false
               },
@@ -247,10 +247,17 @@
       "digitalgarden:Digital Garden Publication Center": false
     }
   },
-  "active": "7634c94a6a668bdd",
+  "active": "d0e9a2e5396fbdb1",
   "lastOpenFiles": [
-    "Session Notes/09 Dangerous Deities/Session 68.md",
+    "Locations/The Deadlands/La Garde De Nuit.md",
+    "Locations/The Deadlands/Le Deuxieme Fils.md",
+    "Locations/The Deadlands/la Baroud D'honneur.md",
+    "Locations/The Deadlands/Celui D'origine.md",
+    "Locations/The Deadlands/Le Vole Du Diable.md",
+    "Locations/The Deadlands/The Deadlands.md",
+    "Locations/Locations.md",
     "Session Notes/09 Dangerous Deities/Session 73.md",
+    "Session Notes/09 Dangerous Deities/Session 68.md",
     "Session Notes/09 Dangerous Deities/Session 69.md",
     "Session Notes/09 Dangerous Deities/Session 67.md",
     "Homepage.md",
@@ -259,7 +266,6 @@
     "Other Information/Races/Dragonborn.md",
     "Gallery.md",
     "Named Characters & Beasts/Important Characters/Issac Bennett.md",
-    "Locations/The Deadlands/Celui D'origine.md",
     "Session Notes/09 Dangerous Deities/Session 72.md",
     "Admin/Templates/New Session.md",
     "Other Information/Races/Races.md",
@@ -276,12 +282,6 @@
     "Locations/Ehobel/Ehobel.md",
     "Locations/OFC/OFC.md",
     "Locations/The Desert/The Desert.md",
-    "Locations/The Deadlands/The Deadlands.md",
-    "Locations/The Dawn Empire/The Dawn Empire.md",
-    "Admin/Gallery Images.md",
-    "Locations/The Dawn Empire/Baytown.md",
-    "Locations/Luminarch Concord/Luminarch Concord.md",
-    "Locations/The Dawn Empire/Newhall.md",
     "The Party.base",
     "Admin/Attachments/@Tulan_New.jpg.~tmp",
     "Admin/Attachments/@Tulan_New.jpg",

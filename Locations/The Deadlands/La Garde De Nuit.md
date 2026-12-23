@@ -8,7 +8,7 @@ icon: place
 discovery: Undiscovered
 ---
 ### Overview
-A place in [[The Deadlands]].
+The Hometown of [[Selene]].
 
 ### History & Mentions
 ```dataview
