@@ -17,7 +17,9 @@
                 "file": "Homepage.md",
                 "mode": "preview",
                 "source": false,
-                "backlinks": true,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null,
                 "backlinkOpts": {
                   "collapseAll": false,
                   "extraContext": false,
@@ -31,6 +33,18 @@
               "pinned": true,
               "icon": "lucide-file",
               "title": "Homepage"
+            }
+          },
+          {
+            "id": "0dffa7e8978dbed7",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.16.2"
+              },
+              "icon": "lucide-book-up",
+              "title": "Release Notes 1.16.2"
             }
           },
           {
@@ -216,7 +230,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Gods & Heralds/Chenris/Chenris.md",
+                "file": "Homepage.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": false
               },
@@ -247,8 +261,9 @@
       "digitalgarden:Digital Garden Publication Center": false
     }
   },
-  "active": "7fc8026fd2494918",
+  "active": "0dffa7e8978dbed7",
   "lastOpenFiles": [
+    "Gods & Heralds/Chenris/Chenris.md",
     "Gods & Heralds/Somnora/Somnora.md",
     "Gods & Heralds/Vaelrith/Vaelrith.md",
     "Gods & Heralds/Lyria/Lyria.md",
@@ -257,7 +272,6 @@
     "Gods & Heralds/Eldros/Eldros.md",
     "Gods & Heralds/Aetherion/Aetherion.md",
     "Gods & Heralds/Aeloria ‡/Aeloria ‡.md",
-    "Gods & Heralds/Chenris/Chenris.md",
     "Gods & Heralds/Chronovorus/Chronovorus.md",
     "Gods & Heralds/Seraphina/Seraphina.md",
     "Gods & Heralds/Gods & Heralds.md",
