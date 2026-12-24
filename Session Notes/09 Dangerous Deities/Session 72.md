@@ -10,11 +10,13 @@ attendance:
   - "[[Rowan Hales]]"
   - "[[Tom Brothers]]"
   - "[[Caleb Hamlet]]"
+writer: "[[Rowan Hales]]"
 ---
 # Session Information
 **Session Date:** 8th Dec 2026 
 **Saga**: `=this.Part`
 **Attendance**: `=this.attendance`
+**Note Writer:** `=this.writer`
 
 # Session Summary 
 #INFORMATION_MISSING_OR_OUT-OF-DATE 

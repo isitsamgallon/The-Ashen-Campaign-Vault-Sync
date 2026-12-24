@@ -36,16 +36,6 @@
             }
           },
           {
-            "id": "dbe387919a69741e",
-            "type": "leaf",
-            "state": {
-              "type": "digital-garden-publication-center",
-              "state": {},
-              "icon": "book-up",
-              "title": "Publication Center"
-            }
-          },
-          {
             "id": "d0e9a2e5396fbdb1",
             "type": "leaf",
             "state": {
@@ -69,6 +59,16 @@
               },
               "icon": "lucide-file",
               "title": "Chenris"
+            }
+          },
+          {
+            "id": "66fe1d6a95984af0",
+            "type": "leaf",
+            "state": {
+              "type": "digital-garden-publication-center",
+              "state": {},
+              "icon": "book-up",
+              "title": "Publication Center"
             }
           },
           {
@@ -150,7 +150,7 @@
             }
           }
         ],
-        "currentTab": 5
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -277,7 +277,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Homepage.md",
+                "file": "Gods & Heralds/Chenris/Chenris.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": false
               },
@@ -290,8 +290,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 472.5,
-    "collapsed": true
+    "width": 472.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -308,8 +307,12 @@
       "digitalgarden:Digital Garden Publication Center": false
     }
   },
-  "active": "877444b9aab66110",
+  "active": "66fe1d6a95984af0",
   "lastOpenFiles": [
+    "Session Notes/09 Dangerous Deities/Session 73.md",
+    "Admin/Templates/New Session.md",
+    "Session Notes/09 Dangerous Deities/Session 72.md",
+    "Named Characters & Beasts/Important Characters/Selene.md",
     "The Party/Viktor Malkovich.md",
     "Session Notes/All Sessions.md",
     "Other Information/Unique Items/Vial of Dragon's Blood.md",
@@ -318,7 +321,6 @@
     "Locations/The Deadlands/Celui D'origine.md",
     "Locations/The Deadlands/Le Deuxieme Fils.md",
     "Named Characters & Beasts/Named Characters & Beasts.md",
-    "Session Notes/09 Dangerous Deities/Session 73.md",
     "Homepage.md",
     "Locations/The Deadlands/La Garde De Nuit.md",
     "Gods & Heralds/Chenris/Chenris.md",
@@ -333,9 +335,6 @@
     "Gods & Heralds/Lyria/Lyria.md",
     "Gods & Heralds/Lorwyn/Lorwyn.md",
     "Gods & Heralds/Ignatius/Ignatius.md",
-    "Gods & Heralds/Eldros/Eldros.md",
-    "Gods & Heralds/Aetherion/Aetherion.md",
-    "Gods & Heralds/Aeloria ‡/Aeloria ‡.md",
     "Admin/Attachments/Wowee_Map.png",
     "Admin/Attachments/Haldir Heleyarus portrait.png.~tmp",
     "Admin/Attachments/Haldir Heleyarus portrait.png",
