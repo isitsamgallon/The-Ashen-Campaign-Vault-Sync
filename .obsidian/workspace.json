@@ -101,7 +101,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Other Information/The Towers.md",
+                "file": "Named Characters & Beasts/Named Characters & Beasts.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -113,12 +113,12 @@
                   "sortOrder": "alphabetical",
                   "showSearch": false,
                   "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
+                  "backlinkCollapsed": true,
+                  "unlinkedCollapsed": false
                 }
               },
               "icon": "lucide-file",
-              "title": "The Towers"
+              "title": "Named Characters & Beasts"
             }
           }
         ],
@@ -279,7 +279,12 @@
   },
   "active": "6872aa37bb96c7d0",
   "lastOpenFiles": [
+    "Locations/Locations.md",
+    "Other Information/The Towers.md",
+    "Named Characters & Beasts/Historically Significant  Characters/Agolin Winterbor.md",
+    "Locations/The Towers.md",
     "Other Information/The Ancient Pillars.md",
+    "Locations/OFC/Whitespire/Whitespire.md",
     "Session Notes/09 Dangerous Deities/Session 73.md",
     "Homepage.md",
     "Gods & Heralds/Chenris/Chenris.md",
@@ -300,11 +305,6 @@
     "Locations/The Deadlands/la Baroud D'honneur.md",
     "Locations/The Deadlands/Celui D'origine.md",
     "Locations/The Deadlands/Le Vole Du Diable.md",
-    "Locations/The Deadlands/The Deadlands.md",
-    "Locations/Locations.md",
-    "Session Notes/09 Dangerous Deities/Session 68.md",
-    "Session Notes/09 Dangerous Deities/Session 69.md",
-    "Session Notes/09 Dangerous Deities/Session 67.md",
     "Admin/Attachments/Wowee_Map.png",
     "Admin/Attachments/Haldir Heleyarus portrait.png.~tmp",
     "Admin/Attachments/Haldir Heleyarus portrait.png",
