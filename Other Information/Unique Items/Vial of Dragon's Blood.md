@@ -1,7 +1,7 @@
 ---
 dg-publish: true
 tags:
-itemdesc: A veil of golden dragon's blood. Can be used in alchemy or drunk immediately
+itemdesc: A vial of golden dragon's blood. Can be used in alchemy or drunk immediately
 slot: Hand
 item: Wondrous Item
 rarity: Very Rare
