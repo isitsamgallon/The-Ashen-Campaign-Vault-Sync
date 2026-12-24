@@ -35,7 +35,7 @@ Cover: "![[ViktorConcept.png|300]]"
 >  Age | 144 |
 >  Alignment | Lawful Good|
 >  Pronouns | He/Him |
->  Family | [[Shoni Anofora]] (Ex-wife) |
+>  Family | [[Shoni Anofora]] (Ex-wife), Orion (Son) |
 >  Player | [[Tom Brothers]] |
 >  ##### Stats
 > Skill | Score | Mod | Prof |
