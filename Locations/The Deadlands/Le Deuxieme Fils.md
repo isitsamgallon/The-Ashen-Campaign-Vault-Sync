@@ -5,6 +5,7 @@ dg-publish: true
 city type: Unknown/Unclear
 icon: place
 discovery: Discovered
+TS: Destroyed
 ---
 ### Description
 A medium-sized abandoned church found in [[The Deadlands]]. The main hall is comprised of rows of dilapidated pews facing a large well-like structure which is too deep to see to the bottom. 

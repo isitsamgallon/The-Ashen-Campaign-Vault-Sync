@@ -10,7 +10,7 @@ aliases:
  >[!infobox]
 > 
 > #  `=this.file.name`
-> ![[Favicon.svg|small image]]
+> ![[Favicon.svg]]
 >  
 > ###### General Information
 > Type | Stat |
@@ -18,13 +18,12 @@ aliases:
 >  Creator | Original Unknown, [[Niaross †]] (New Towers)  |
 >  Function  | Inhibit God's influence on the material plane |
 >  Power Source | [[Terathra]]'s tentacles |
->
->##### Important Locations
->• [[Whitespire]]
->• [[The Tower of Ishnmel]]
->• [[The All-Father Temple]]
->• [[Dawnhaven]]
->• [[Lost Haven]]
+>###### Known Towers
+>```dataview
+>TABLE WITHOUT ID
+>  file.link AS "Location", TS as "Tower Status"
+>FROM #Tower
+>```
 
 ### Overview
 Ancient devices that have the ability to hold back the [[Gods & Heralds|Gods]] from directly interacting with the material plane. 
@@ -39,15 +38,3 @@ These new towers are much more powerful than the old ones in part due each one b
 
 ### Other Information
 It is assumed that [[The Auditors]] have some hand in helping maintain or protect the towers due to their primary purpose being to combat the influence of [[Gods & Heralds|The Ashen Pantheon]] on the material plane, however this is unconfirmed. 
-
-### Known Tower Locations
-- [[Whitespire]] (Destroyed)
-- [[Lost Haven]] (Destroyed)
-- [[Ishnmel]] (Destroyed)
-- [[Saleh Tower]]
-- [[Horith Tower]]
-- [[The All-Father Temple]] (Destroyed)
-- [[Iron Forge]] 
-- [[The Dawnhaven Crypts]] (Destroyed)
-- [[The Elderwood]] (Destroyed)
-- [[Le Deuxieme Fils]] (Destroyed)
