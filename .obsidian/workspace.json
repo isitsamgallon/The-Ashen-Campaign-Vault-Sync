@@ -122,6 +122,32 @@
               "icon": "lucide-file",
               "title": "The Towers"
             }
+          },
+          {
+            "id": "877444b9aab66110",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Session Notes/All Sessions.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "All Sessions"
+            }
           }
         ],
         "currentTab": 3
@@ -284,6 +310,9 @@
   },
   "active": "7634c94a6a668bdd",
   "lastOpenFiles": [
+    "Session Notes/All Sessions.md",
+    "Homepage.md",
+    "Session Notes/09 Dangerous Deities/Session 73.md",
     "Locations/The Deadlands/La Garde De Nuit.md",
     "Other Information/The Towers.md",
     "Gods & Heralds/Chenris/Chenris.md",
@@ -295,8 +324,6 @@
     "Locations/The Towers.md",
     "Other Information/The Ancient Pillars.md",
     "Locations/OFC/Whitespire/Whitespire.md",
-    "Session Notes/09 Dangerous Deities/Session 73.md",
-    "Homepage.md",
     "Gods & Heralds/Somnora/Somnora.md",
     "Gods & Heralds/Vaelrith/Vaelrith.md",
     "Gods & Heralds/Lyria/Lyria.md",
@@ -309,7 +336,6 @@
     "Gods & Heralds/Seraphina/Seraphina.md",
     "Gods & Heralds/Gods & Heralds.md",
     "Session Notes/09 Dangerous Deities/Session 72.md",
-    "Locations/The Deadlands/la Baroud D'honneur.md",
     "Admin/Attachments/Wowee_Map.png",
     "Admin/Attachments/Haldir Heleyarus portrait.png.~tmp",
     "Admin/Attachments/Haldir Heleyarus portrait.png",
