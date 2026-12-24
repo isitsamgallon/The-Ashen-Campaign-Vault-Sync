@@ -5,6 +5,7 @@ aliases:
   - The Tower
   - The Ancient Pillars
   - meteor
+  - Towers
 ---
  >[!infobox]
 > 
