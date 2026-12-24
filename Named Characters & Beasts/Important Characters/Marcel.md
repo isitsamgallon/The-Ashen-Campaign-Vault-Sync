@@ -7,7 +7,7 @@ dg-publish: true
 icon: npc
 Status: Alive
 age: Ancient
-race: dhampir
+race: Vampire
 gender: Male
 faction:
   - The Black Cult

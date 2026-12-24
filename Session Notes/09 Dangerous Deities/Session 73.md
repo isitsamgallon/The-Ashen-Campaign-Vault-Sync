@@ -16,7 +16,7 @@ writer: "[[Sam Gallon]]"
 # Session Information
 **Session Date:** 23rd Dec 2026 
 **Saga**: `=this.Part` 
-**Attendance**:** `=this.attendance`
+**Attendance:** `=this.attendance`
 **Note Writer:** `=this.writer`
 
 # Session Summary 

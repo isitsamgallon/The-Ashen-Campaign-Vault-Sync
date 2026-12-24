@@ -16,7 +16,7 @@ writer:
 # Session Information
 **Session Date:** <% tp.file.creation_date("Do MMM Y") %> 
 **Saga**: `=this.Part`
-**Attendance**: `=this.attendance`
+**Attendance:** `=this.attendance`
 **Note Writer:** `=this.writer`
 <% tp.file.rename("Session " + tp.user.getNewSessionNumber(tp)) %>
 # Session Summary 

@@ -41,11 +41,8 @@ quantity: 2/3
 
 
 
-### Features
-
-
-### Recharge
-
+### Overview
+One of 3 vials of golden blood taken from [[Auric Thalassar]] after [[the party]] defeated him. [[Issac Bennett]] later revealed that drinking the blood would give the drinker nnear-infiniteamounts of magic for no longer than 3 seconds. it would most likely destroy the body of the user however. 
  
 ### History & Mentions
 ```dataview
