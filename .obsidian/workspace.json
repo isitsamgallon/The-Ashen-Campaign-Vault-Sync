@@ -36,18 +36,6 @@
             }
           },
           {
-            "id": "0dffa7e8978dbed7",
-            "type": "leaf",
-            "state": {
-              "type": "release-notes",
-              "state": {
-                "currentVersion": "1.16.2"
-              },
-              "icon": "lucide-book-up",
-              "title": "Release Notes 1.16.2"
-            }
-          },
-          {
             "id": "7fc8026fd2494918",
             "type": "leaf",
             "state": {
@@ -66,7 +54,9 @@
                 "file": "Gods & Heralds/Chenris/Chenris.md",
                 "mode": "source",
                 "source": false,
-                "backlinks": true,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null,
                 "backlinkOpts": {
                   "collapseAll": false,
                   "extraContext": false,
@@ -104,9 +94,35 @@
               "icon": "lucide-file",
               "title": "La Garde De Nuit"
             }
+          },
+          {
+            "id": "6872aa37bb96c7d0",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Session Notes/09 Dangerous Deities/Session 73.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Session 73"
+            }
           }
         ],
-        "currentTab": 1
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -261,8 +277,9 @@
       "digitalgarden:Digital Garden Publication Center": false
     }
   },
-  "active": "0dffa7e8978dbed7",
+  "active": "6872aa37bb96c7d0",
   "lastOpenFiles": [
+    "Homepage.md",
     "Gods & Heralds/Chenris/Chenris.md",
     "Gods & Heralds/Somnora/Somnora.md",
     "Gods & Heralds/Vaelrith/Vaelrith.md",
@@ -287,7 +304,6 @@
     "Session Notes/09 Dangerous Deities/Session 68.md",
     "Session Notes/09 Dangerous Deities/Session 69.md",
     "Session Notes/09 Dangerous Deities/Session 67.md",
-    "Homepage.md",
     "Admin/Attachments/Wowee_Map.png",
     "Named Characters & Beasts/Important Characters/Kaelis Ignithar.md",
     "Admin/Attachments/Haldir Heleyarus portrait.png.~tmp",

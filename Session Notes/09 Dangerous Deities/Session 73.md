@@ -29,4 +29,4 @@ attendance:
 - 
 
 # Footnotes
-
+[^1]: [[Mordecai Reverence|Mordecai]] was thinking of when [[Kal The Korrigan †|Kal]] accidentally set a forest on fire when defending a wagon from a large group of [[Goblin]]s in [[Session 00]].
