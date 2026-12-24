@@ -30,4 +30,5 @@ attendance:
 
 # Footnotes
 [^1]: [[Mordecai Reverence|Mordecai]] was thinking of when [[Kal The Korrigan †|Kal]] accidentally set a forest on fire when defending a wagon from a large group of [[Goblin]]s in [[Session 00]].
-[^2]: [[Halfbie]] is referring to [[The Hand]] and the rest of [[Marcel]]'s servants trying their best to prevent [[Marcel]]'s awakening and rise to power in [[Session 69]]
+[^2]: [[Halfbie]] is referring to [[The Hand]] and the rest of [[Marcel]]'s servants trying their best to prevent [[Marcel]]'s awakening and rise to power in [[Session 69]].
+[^3]: Referring to eventsd that happened 
