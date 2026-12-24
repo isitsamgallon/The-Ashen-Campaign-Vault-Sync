@@ -6,6 +6,7 @@ aliases:
   - The Ancient Pillars
   - meteor
   - Towers
+  - Ancient Towers
 ---
  >[!infobox]
 > 
@@ -24,6 +25,7 @@ aliases:
 >  file.link AS "Location", TS as "Tower Status"
 >FROM #Tower
 >```
+
 
 ### Overview
 Ancient devices that have the ability to hold back the [[Gods & Heralds|Gods]] from directly interacting with the material plane. 

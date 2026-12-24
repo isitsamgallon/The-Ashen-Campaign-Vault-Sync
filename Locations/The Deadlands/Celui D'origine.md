@@ -1,11 +1,13 @@
 ---
 tags:
   - Discovered
+  - Tower
 Nation: The Deadlands
 dg-publish: true
 city type: Unknown/Unclear
 icon: place
 discovery: Discovered
+TS: Destroyed
 ---
 ### Description
 The entrance to [[Marcel's Crypt]].

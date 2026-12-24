@@ -1,5 +1,6 @@
 ---
 tags:
+  - Tower
 Nation: The Deadlands
 dg-publish: true
 city type: Unknown/Unclear
