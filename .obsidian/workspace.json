@@ -34,8 +34,35 @@
               "icon": "lucide-file",
               "title": "Homepage"
             }
+          },
+          {
+            "id": "38176fe24fc5de99",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Session Notes/09 Dangerous Deities/Session 73.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Session 73"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -162,7 +189,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Homepage.md",
+                "file": "Session Notes/09 Dangerous Deities/Session 73.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": false
               },
@@ -192,12 +219,12 @@
       "digitalgarden:Digital Garden Publication Center": false
     }
   },
-  "active": "0be0f0d25b93cd20",
+  "active": "38176fe24fc5de99",
   "lastOpenFiles": [
+    "Homepage.md",
     "Admin/Templates/New Session.md",
     "Session Notes/09 Dangerous Deities/Session 73.md",
     "README.md",
-    "Homepage.md",
     "Other Information/Unique Items/Vial of Dragon's Blood.md",
     "Named Characters & Beasts/Selene.md",
     "Named Characters & Beasts/Important Characters/Marcel.md",
