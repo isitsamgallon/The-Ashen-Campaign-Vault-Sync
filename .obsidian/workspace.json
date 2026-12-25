@@ -34,17 +34,31 @@
             }
           },
           {
-            "id": "7fc8026fd2494918",
+            "id": "963bdc060c586d61",
             "type": "leaf",
             "state": {
-              "type": "digital-garden-publication-center",
-              "state": {},
-              "icon": "book-up",
-              "title": "Publication Center"
+              "type": "markdown",
+              "state": {
+                "file": "Session Notes/09 Dangerous Deities/Session 71.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Session 71"
             }
           },
           {
-            "id": "d0e9a2e5396fbdb1",
+            "id": "7252ecc140f045bb",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -68,7 +82,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -127,7 +141,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 374.5
+    "width": 280.5
   },
   "right": {
     "id": "8a89b070f138d311",
@@ -205,11 +219,10 @@
       }
     ],
     "direction": "horizontal",
-    "width": 472.5
+    "width": 320.5
   },
   "left-ribbon": {
     "hiddenItems": {
-      "obsidian-git:Open Git source control": false,
       "bases:Create new base": false,
       "audio-recorder:Start/stop recording": false,
       "graph:Open graph view": false,
@@ -219,21 +232,35 @@
       "switcher:Open quick switcher": false,
       "homepage:Open homepage": false,
       "templater-obsidian:Templater": false,
-      "digitalgarden:Digital Garden Publication Center": false
+      "digitalgarden:Digital Garden Publication Center": false,
+      "obsidian-git:Open Git source control": false
     }
   },
-  "active": "7fc8026fd2494918",
+  "active": "7252ecc140f045bb",
   "lastOpenFiles": [
+    "Named Characters & Beasts/Important Characters/Issac Bennett.md",
+    "Locations/The Deadlands/Le Deuxieme Fils.md",
+    "Session Notes/09 Dangerous Deities/Session 72.md",
+    "Locations/The Deadlands/Celui D'origine.md",
+    "The Party/Wurinn Fuuldrusch.md",
+    "Other Information/Classes/wizard.md",
+    "Other Information/Classes/wizard-order-of-scribes-tce.md",
+    "Other Information/Classes/classes.md",
+    "Other Information/Classes/bard.md",
+    "3-Mechanics/CLI/spells/cure-wounds.md",
+    "3-Mechanics/CLI/spells",
+    "3-Mechanics/CLI",
+    "3-Mechanics",
+    "Other Information/Display Tags/The Party.md",
+    "The Party/Dead/Chenris Tallfellow ‡.md",
+    "The Party/Aiden Knight.md",
+    "The Party/Viktor Malkovich.md",
+    "The Party/Mordecai Reverence.md",
     "Homepage.md",
     "Admin/Attachments/Wowee_Map.png",
+    "Session Notes/09 Dangerous Deities/Session 6.md",
+    "Session Notes/09 Dangerous Deities/Session 71.md",
     "Named Characters & Beasts/Important Characters/Kaelis Ignithar.md",
-    "Other Information/Races/Dragonborn.md",
-    "Gallery.md",
-    "Named Characters & Beasts/Important Characters/Issac Bennett.md",
-    "Locations/The Deadlands/Celui D'origine.md",
-    "Session Notes/09 Dangerous Deities/Session 72.md",
-    "Admin/Templates/New Session.md",
-    "Other Information/Races/Races.md",
     "Named Characters & Beasts/Important Characters/Haldir Heleyarus.md",
     "Admin/Attachments/Haldir Heleyarus portrait.png.~tmp",
     "Admin/Attachments/Haldir Heleyarus portrait.png",
@@ -247,16 +274,7 @@
     "Locations/Ehobel/Ehobel.md",
     "Locations/OFC/OFC.md",
     "Locations/The Desert/The Desert.md",
-    "Locations/The Deadlands/The Deadlands.md",
-    "Locations/The Dawn Empire/The Dawn Empire.md",
-    "Admin/Gallery Images.md",
-    "Locations/The Dawn Empire/Baytown.md",
-    "Locations/Luminarch Concord/Luminarch Concord.md",
-    "Locations/The Dawn Empire/Newhall.md",
-    "Locations/Locations.md",
     "The Party.base",
-    "The Party/Other Party Members/Meta/Sam Gallon.md",
-    "Named Characters & Beasts/Freya Knight.md",
     "Admin/Attachments/@Tulan_New.jpg.~tmp",
     "Admin/Attachments/@Tulan_New.jpg",
     "Admin/Attachments/@Uvam_New.jpg.~tmp",
@@ -264,11 +282,8 @@
     "Admin/Attachments/@EmberPeak_New.jpg",
     "Admin/Attachments/@LostHaven_New.jpg.~tmp",
     "Admin/Attachments/@LostHaven_New.jpg",
-    "Admin/Attachments/@TheEmraldFort_New.jpg.~tmp",
     "Admin/Attachments/@TheEmraldFort_New.jpg",
-    "Admin/Attachments/@ItoneIsle_New.jpg.~tmp",
     "Admin/Attachments/@ItoneIsle_New.jpg",
-    "Admin/Attachments/@TheGoldenFort_New.jpg.~tmp",
     "Untitled.canvas",
     "Untitled 1.canvas"
   ]
