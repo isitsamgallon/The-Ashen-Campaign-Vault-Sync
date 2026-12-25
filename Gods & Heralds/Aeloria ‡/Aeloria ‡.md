@@ -20,7 +20,7 @@ cover: "![[AeloriaGlass.png]]"
 > | Type | Stat |
 > | :----: | --- |
 > | Race | God |
-> | Speciality | Light, Knowledge, Hope, and Enlightenment |
+> | Specialities | Light, Knowledge, Hope, and Enlightenment |
 > | Titles | **The Goddess of Light, Bringer of Knowledge** |
 > | Typcial Alignment | Good |
 > | Pronouns | She/ Her|

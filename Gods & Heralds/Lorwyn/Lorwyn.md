@@ -19,7 +19,7 @@ cover: "![[LorwynnGlass.png]]"
 > | Type | Stat |
 > | :----: | --- |
 > | Race | God |
-> | Specialties | Deception, Chaos, Trickery, and Change |
+> | Specialities | Deception, Chaos, Trickery, and Change |
 > | Titles | **The Fey Sovereign, Supreme Trickster** |
 > | Typical Alignment | Neutral |
 > | Pronouns | She/ Her |

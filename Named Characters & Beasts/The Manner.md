@@ -7,7 +7,7 @@ dg-publish: true
 icon: npc
 Status: Alive
 age: Unknown
-race: Vampire/Fae
+race: Vampire
 gender: Female
 faction:
   - Marcel's Clan

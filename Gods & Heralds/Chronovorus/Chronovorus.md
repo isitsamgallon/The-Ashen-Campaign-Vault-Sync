@@ -19,7 +19,7 @@ cover: "![[ChronovourisGlass.png]]"
 > | Type | Stat |
 > | :----: | --- |
 > | Race | God |
-> | Specialties | Time, Chaos, Destruction, Entropy, and Manipulation |
+> | Specialities | Time, Chaos, Destruction, Entropy, and Manipulation |
 > | Titles | **The Temporal Harbinger, Bringer of Chaos** |
 > | Typcial Alignment | Evil |
 > | Pronouns | He/ Him |

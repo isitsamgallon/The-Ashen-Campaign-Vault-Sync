@@ -1,12 +1,10 @@
 ---
 tags:
-  - Tower
   - Discovered
 Nation: The Deadlands
 dg-publish: true
 city type: Unknown/Unclear
 icon: place
-TS: Destroyed
 TQ_show_tags: true
 discovery: Discovered
 ---
