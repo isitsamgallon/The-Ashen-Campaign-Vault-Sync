@@ -60,8 +60,35 @@
               "icon": "lucide-file",
               "title": "Session 72"
             }
+          },
+          {
+            "id": "6d7a64820d5a8176",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Session Notes/09 Dangerous Deities/Session 72.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Session 72"
+            }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -188,7 +215,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Homepage.md",
+                "file": "Session Notes/09 Dangerous Deities/Session 72.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": false
               },
@@ -218,10 +245,10 @@
       "digitalgarden:Digital Garden Publication Center": false
     }
   },
-  "active": "0be0f0d25b93cd20",
+  "active": "6d7a64820d5a8176",
   "lastOpenFiles": [
-    "Session Notes/09 Dangerous Deities/Session 73.md",
     "Homepage.md",
+    "Session Notes/09 Dangerous Deities/Session 73.md",
     "Admin/Templates/New Session.md",
     "README.md",
     "Other Information/Unique Items/Vial of Dragon's Blood.md",
