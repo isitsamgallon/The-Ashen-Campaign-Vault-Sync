@@ -17,9 +17,7 @@
                 "file": "Homepage.md",
                 "mode": "preview",
                 "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null,
+                "backlinks": true,
                 "backlinkOpts": {
                   "collapseAll": false,
                   "extraContext": false,
@@ -36,17 +34,15 @@
             }
           },
           {
-            "id": "38176fe24fc5de99",
+            "id": "963bdc060c586d61",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Session Notes/09 Dangerous Deities/Session 72.md",
+                "file": "Session Notes/09 Dangerous Deities/Session 71.md",
                 "mode": "source",
                 "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null,
+                "backlinks": true,
                 "backlinkOpts": {
                   "collapseAll": false,
                   "extraContext": false,
@@ -58,21 +54,19 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Session 72"
+              "title": "Session 71"
             }
           },
           {
-            "id": "6d7a64820d5a8176",
+            "id": "8eeb579928283452",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Session Notes/09 Dangerous Deities/Session 72.md",
+                "file": "Locations/Snowport.md",
                 "mode": "source",
                 "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null,
+                "backlinks": true,
                 "backlinkOpts": {
                   "collapseAll": false,
                   "extraContext": false,
@@ -84,7 +78,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Session 72"
+              "title": "Snowport"
             }
           }
         ],
@@ -138,10 +132,7 @@
             "type": "leaf",
             "state": {
               "type": "bookmarks",
-              "state": {
-                "showSearch": false,
-                "searchQuery": ""
-              },
+              "state": {},
               "icon": "lucide-bookmark",
               "title": "Bookmarks"
             }
@@ -150,7 +141,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 374.5
+    "width": 280.5
   },
   "right": {
     "id": "8a89b070f138d311",
@@ -215,9 +206,9 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Session Notes/09 Dangerous Deities/Session 72.md",
+                "file": "Locations/Snowport.md",
                 "linksCollapsed": false,
-                "unlinkedCollapsed": false
+                "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
               "title": "Outgoing links"
@@ -228,11 +219,10 @@
       }
     ],
     "direction": "horizontal",
-    "width": 472.5
+    "width": 320.5
   },
   "left-ribbon": {
     "hiddenItems": {
-      "obsidian-git:Open Git source control": false,
       "bases:Create new base": false,
       "audio-recorder:Start/stop recording": false,
       "graph:Open graph view": false,
@@ -242,40 +232,44 @@
       "switcher:Open quick switcher": false,
       "homepage:Open homepage": false,
       "templater-obsidian:Templater": false,
-      "digitalgarden:Digital Garden Publication Center": false
+      "digitalgarden:Digital Garden Publication Center": false,
+      "obsidian-git:Open Git source control": false
     }
   },
-  "active": "6d7a64820d5a8176",
+  "active": "8eeb579928283452",
   "lastOpenFiles": [
-    "Homepage.md",
-    "Session Notes/09 Dangerous Deities/Session 73.md",
-    "Admin/Templates/New Session.md",
-    "README.md",
-    "Other Information/Unique Items/Vial of Dragon's Blood.md",
-    "Named Characters & Beasts/Selene.md",
-    "Named Characters & Beasts/Important Characters/Marcel.md",
-    "Other Information/Races/Vampire.md",
-    "Named Characters & Beasts/Named Characters & Beasts.md",
-    "Named Characters & Beasts/The Ear.md",
-    "Named Characters & Beasts/The Eyes.md",
-    "Named Characters & Beasts/The Hand.md",
-    "Named Characters & Beasts/The Manner.md",
-    "Named Characters & Beasts/The Mouth.md",
-    "Other Information/Races/Races.md",
-    "Gods & Heralds/Chenris/Chenris.md",
     "Session Notes/09 Dangerous Deities/Session 72.md",
-    "The Party/Viktor Malkovich.md",
-    "Session Notes/All Sessions.md",
-    "Other Information/The Towers.md",
-    "Locations/The Deadlands/The Deadlands.md",
-    "Locations/The Deadlands/Celui D'origine.md",
+    "Homepage.md",
+    "Locations/Ehobel/Caalona.md",
+    "Session Notes/09 Dangerous Deities/Session 73.md",
+    "Session Notes/03 The Worst Diplomates/Session 17.md",
+    "Named Characters & Beasts/Beasts & Animals/Elven Cannibals.md",
+    "Other Information/Unique Items/Vial of Dragon's Blood.md",
+    "Named Characters & Beasts/Important Characters/Issac Bennett.md",
     "Locations/The Deadlands/Le Deuxieme Fils.md",
-    "Locations/The Deadlands/La Garde De Nuit.md",
-    "Other Information/Forge of the Astral Blades/locations/The Elderwood.md",
-    "Locations/Locations.md",
+    "Locations/The Deadlands/Celui D'origine.md",
+    "The Party/Wurinn Fuuldrusch.md",
+    "Other Information/Classes/wizard.md",
+    "Other Information/Classes/wizard-order-of-scribes-tce.md",
+    "Other Information/Classes/classes.md",
+    "Other Information/Classes/bard.md",
+    "3-Mechanics/CLI/spells/cure-wounds.md",
+    "3-Mechanics/CLI/spells",
+    "3-Mechanics/CLI",
+    "3-Mechanics",
+    "Other Information/Display Tags/The Party.md",
+    "The Party/Dead/Chenris Tallfellow ‡.md",
+    "The Party/Aiden Knight.md",
+    "The Party/Viktor Malkovich.md",
+    "The Party/Mordecai Reverence.md",
     "Admin/Attachments/Wowee_Map.png",
+    "Session Notes/09 Dangerous Deities/Session 6.md",
+    "Session Notes/09 Dangerous Deities/Session 71.md",
+    "Named Characters & Beasts/Important Characters/Kaelis Ignithar.md",
+    "Named Characters & Beasts/Important Characters/Haldir Heleyarus.md",
     "Admin/Attachments/Haldir Heleyarus portrait.png.~tmp",
     "Admin/Attachments/Haldir Heleyarus portrait.png",
+    "Named Characters & Beasts/Important Characters/Ebis Daro.md",
     "Admin/Attachments/Galen Verix Portrait.png.~tmp",
     "Admin/Attachments/Galen Verix Portrait.png",
     "Admin/Attachments/Ebis Daro Portrait.png.~tmp",
@@ -288,11 +282,8 @@
     "Admin/Attachments/@EmberPeak_New.jpg",
     "Admin/Attachments/@LostHaven_New.jpg.~tmp",
     "Admin/Attachments/@LostHaven_New.jpg",
-    "Admin/Attachments/@TheEmraldFort_New.jpg.~tmp",
     "Admin/Attachments/@TheEmraldFort_New.jpg",
-    "Admin/Attachments/@ItoneIsle_New.jpg.~tmp",
     "Admin/Attachments/@ItoneIsle_New.jpg",
-    "Admin/Attachments/@TheGoldenFort_New.jpg.~tmp",
     "Untitled.canvas",
     "Untitled 1.canvas"
   ]
