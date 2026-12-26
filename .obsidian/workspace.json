@@ -61,8 +61,7 @@
               "title": "Session 72"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -189,7 +188,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Session Notes/09 Dangerous Deities/Session 72.md",
+                "file": "Homepage.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": false
               },
@@ -219,7 +218,7 @@
       "digitalgarden:Digital Garden Publication Center": false
     }
   },
-  "active": "38176fe24fc5de99",
+  "active": "0be0f0d25b93cd20",
   "lastOpenFiles": [
     "Session Notes/09 Dangerous Deities/Session 73.md",
     "Homepage.md",
